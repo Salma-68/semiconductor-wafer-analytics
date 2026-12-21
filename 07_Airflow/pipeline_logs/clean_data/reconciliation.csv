@@ -1,0 +1,39 @@
+check,compared,mismatches,status,note
+row flow production: staging rows = removed/held + clean rows,2037,0,PASS,"staging 2037, removed/held 28, clean 2009"
+row flow defect_inspection: staging rows = removed/held + clean rows,3044,0,PASS,"staging 3044, removed/held 20, clean 3024"
+row flow sensor_logs: staging rows = removed/held + clean rows,2532,0,PASS,"staging 2532, removed/held 12, clean 2520"
+row flow maintenance_api: staging rows = removed/held + clean rows,45,0,PASS,"staging 45, removed/held 2, clean 43"
+row flow orders_targets: staging rows = removed/held + clean rows,81,0,PASS,"staging 81, removed/held 0, clean 81"
+wafers found in mart,2009,0,PASS,
+production lot_id equals mart,2009,0,PASS,
+production date_key equals mart,2009,0,PASS,
+production product_key equals mart,2009,0,PASS,
+production equipment_key equals mart,2009,0,PASS,
+production units_in equals mart,2009,0,PASS,
+production good_units equals mart,2009,0,PASS,
+production first_pass_good_units equals mart,2009,0,PASS,
+production completion_timestamp equals mart,2009,0,PASS,
+production release_timestamp within 60 seconds of mart,2009,0,PASS,source system keeps minutes only
+production cycle_minutes within 1 minute of mart,2009,0,PASS,precision limit of minute-level timestamps
+production total good_units equals mart,1,0,PASS,"clean 804,820 vs mart 804,820"
+defect rows found in mart,3024,0,PASS,
+defect wafer_id equals mart,3024,0,PASS,
+defect defect_key equals mart,3024,0,PASS,
+defect defect_count equals mart,3024,0,PASS,
+defect severity equals mart,3024,0,PASS,
+defect x_mm / y_mm equal mart,3024,0,PASS,
+sensor readings found in mart (unflagged rows),2502,0,PASS,
+sensor temperature equals mart within 0.01 C (incl. converted F),2502,0,PASS,
+sensor pressure and vibration equal mart,2502,0,PASS,
+events found in mart,43,0,PASS,
+event equipment_key equals mart,43,0,PASS,
+event event_type equals mart,43,0,PASS,
+event downtime_minutes equals mart,43,0,PASS,
+event failure_code equals mart,43,0,PASS,
+event action equals mart,43,0,PASS,
+orders found in mart,81,0,PASS,
+order lot_id equals mart,81,0,PASS,
+order product_key equals mart,81,0,PASS,
+order target_qty equals mart,81,0,PASS,
+order due_date equals mart,81,0,PASS,
+order priority equals mart (where not missing),76,0,PASS,

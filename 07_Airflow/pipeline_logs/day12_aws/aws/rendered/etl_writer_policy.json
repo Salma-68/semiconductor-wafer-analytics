@@ -1,0 +1,53 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListOnlyTheProjectPrefixes",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::wafer-yield-sbm-2026",
+      "Condition": {
+        "StringLike": {
+          "s3:prefix": [
+            "raw/*",
+            "processed/*",
+            "rejected/*",
+            "audit/*"
+          ]
+        }
+      }
+    },
+    {
+      "Sid": "RawZoneReadAndAddOnly",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject"
+      ],
+      "Resource": "arn:aws:s3:::wafer-yield-sbm-2026/raw/*"
+    },
+    {
+      "Sid": "ProcessedRejectedAuditReadWrite",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:DeleteObject"
+      ],
+      "Resource": [
+        "arn:aws:s3:::wafer-yield-sbm-2026/processed/*",
+        "arn:aws:s3:::wafer-yield-sbm-2026/rejected/*",
+        "arn:aws:s3:::wafer-yield-sbm-2026/audit/*"
+      ]
+    },
+    {
+      "Sid": "RawZoneIsImmutable",
+      "Effect": "Deny",
+      "Action": [
+        "s3:DeleteObject",
+        "s3:DeleteObjectVersion"
+      ],
+      "Resource": "arn:aws:s3:::wafer-yield-sbm-2026/raw/*"
+    }
+  ]
+}

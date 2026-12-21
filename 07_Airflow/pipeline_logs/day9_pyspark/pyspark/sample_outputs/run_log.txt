@@ -1,0 +1,5 @@
+[ 10.5s] 1. parsed 65,485 log lines
+[ 13.6s] 2. cleaned: 65,160 readings after removing 325 duplicates
+[ 14.9s] 3. control limits and anomaly scoring defined
+[ 25.5s] 5. failure/alert evaluation: 411 of 432 failures had an alert in the previous 24 h
+[ 26.7s] 6. writing Parquet with the pandas writer

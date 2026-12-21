@@ -1,0 +1,13 @@
+product_key,product,technology_node,package,customer_segment
+1,PWR-MOS-40V,90nm,TO-220,Automotive
+2,PWR-MOS-100V,90nm,DFN-8,Industrial
+3,MCU-M0-32,65nm,QFN-48,Consumer
+4,MCU-M4-128,40nm,LQFP-64,Industrial
+5,MCU-M7-512,28nm,BGA-144,Automotive
+6,SEN-ACC-3X,130nm,LGA-14,Consumer
+7,SEN-PRS-BAR,130nm,LGA-8,Automotive
+8,RF-PA-5G,28nm,BGA-64,Telecom
+9,RF-TRX-BLE,40nm,QFN-32,Consumer
+10,PMIC-12,90nm,QFN-24,Automotive
+11,ADC-16B,65nm,TSSOP-20,Industrial
+12,MEM-NOR-64M,40nm,SOIC-8,Telecom

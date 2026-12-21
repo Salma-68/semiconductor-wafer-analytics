@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: stg_production
+    description: "Production export with trimmed IDs, casted numbers and parsed dates. One row per source row (duplicates still present)."
+  - name: stg_defects
+    description: "Defect inspection rows with parsed ID, normalised defect type, split x/y position."
+  - name: stg_sensor
+    description: "Sensor log lines split into columns; pressure 'NA' becomes NULL. Temperature is still in Celsius or Fahrenheit as logged."
+  - name: stg_maintenance
+    description: "Maintenance API events with parsed timestamps; missing failure type becomes NONE."
+  - name: stg_orders
+    description: "Orders and targets with parsed due date."
+  - name: stg_equipment
+    description: "Equipment master."
+  - name: stg_products
+    description: "Product master."
+  - name: stg_defect_types
+    description: "Defect type master with a normalised name used for matching."

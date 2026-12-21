@@ -1,0 +1,53 @@
+topic,item,value
+Overview,Wafers,53475
+Overview,Lots,2139
+Overview,Date range,2026-01-01 to 2026-06-30
+Overview,Final yield %,90.44
+Overview,First pass yield %,87.84
+Overview,Scrap rate %,9.56
+Overview,Average cycle time (min),98.4
+Yield by product (lowest 3),MEM-NOR-64M,90.02
+Yield by product (lowest 3),SEN-ACC-3X,90.21
+Yield by product (lowest 3),RF-TRX-BLE,90.32
+Yield by product,Highest,PWR-MOS-100V (90.73%)
+Yield by tool (lowest 5),WP-03 (Test),80.93
+Yield by tool (lowest 5),CC-02 (Deposition),81.49
+Yield by tool (lowest 5),MS-03 (Inspection),81.78
+Yield by tool (lowest 5),CC-04 (Deposition),83.38
+Yield by tool (lowest 5),CP-04 (Planarization),84.63
+Yield by tool,Median tool yield %,91.81
+Yield by process stage,Lowest,Deposition (88.22%)
+Yield by process stage,Highest,Lithography (92.51%)
+Defects,Total defects,476777
+Defects,Types that make up 80% of defects,10
+Defects (top 3 types),Particle,70950 (14.9%)
+Defects (top 3 types),Probe Mark Damage,49353 (10.4%)
+Defects (top 3 types),Micro-scratch,40734 (8.5%)
+Defects,Critical + High share %,42.2
+Defects,Top category,Contamination (22.9%)
+Equipment,Unplanned failures,432
+Equipment,Unplanned downtime (hours),683.9
+Equipment,Overall MTBF (hours),300.0
+Equipment,Overall MTTR (hours),1.58
+Downtime (top 5 tools),MS-03 (Inspection),"35 failures, 56.4 h, MTBF 122 h, MTTR 1.6 h"
+Downtime (top 5 tools),CC-04 (Deposition),"31 failures, 43.0 h, MTBF 139 h, MTTR 1.4 h"
+Downtime (top 5 tools),CP-04 (Planarization),"29 failures, 40.4 h, MTBF 148 h, MTTR 1.4 h"
+Downtime (top 5 tools),CC-02 (Deposition),"28 failures, 40.1 h, MTBF 154 h, MTTR 1.4 h"
+Downtime (top 5 tools),CP-02 (Planarization),"16 failures, 39.3 h, MTBF 269 h, MTTR 2.5 h"
+Equipment,Tools in both lowest-yield 5 and highest-downtime 5,"CC-02, CC-04, CP-04, MS-03"
+Equipment,Top failure code by downtime,MET-STAGE (61.8 h)
+Yield by shift,Shift A,91.17
+Yield by shift,Shift B,90.55
+Yield by shift,Shift C,89.58
+Yield by fab area,Range,88.45% to 91.93%
+Throughput,Average wafers per day,295.4
+Throughput,Busiest / quietest day,375 / 225
+Cycle time,Fastest node,90nm (94 min)
+Cycle time,Slowest node,40nm (104 min)
+Cycle time,Slowest process stage,Implant (100 min)
+Sensors,Temperature rise 0-6 h before failure vs baseline (C),5.99
+Sensors,Vibration rise 0-6 h before failure vs baseline (mm/s),0.97
+Sensors,Temperature rise 24-48 h before failure (C),0.14
+Delivery,Lots,2139
+Delivery,On-time completion %,100.0
+Delivery,Lowest on-time product,ADC-16B (100.0%)

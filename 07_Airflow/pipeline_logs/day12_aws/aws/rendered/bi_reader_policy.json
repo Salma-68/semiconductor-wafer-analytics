@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListProcessedOnly",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::wafer-yield-sbm-2026",
+      "Condition": {
+        "StringLike": {
+          "s3:prefix": [
+            "processed/*"
+          ]
+        }
+      }
+    },
+    {
+      "Sid": "ReadProcessedOnly",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::wafer-yield-sbm-2026/processed/*"
+    }
+  ]
+}

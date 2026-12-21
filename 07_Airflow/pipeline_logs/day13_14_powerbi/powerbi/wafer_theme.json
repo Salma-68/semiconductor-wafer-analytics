@@ -1,0 +1,7 @@
+{
+  "name": "Wafer Dashboard",
+  "dataColors": ["#2563EB", "#DC2626", "#16A34A", "#F59E0B", "#7C3AED", "#0891B2", "#DB2777", "#6B7280"],
+  "background": "#FFFFFF", "foreground": "#111827", "tableAccent": "#1F2937",
+  "good": "#16A34A", "neutral": "#F59E0B", "bad": "#DC2626",
+  "textClasses": {"title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#111827"}, "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#374151"}}
+}

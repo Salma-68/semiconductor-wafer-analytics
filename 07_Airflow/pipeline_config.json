@@ -1,0 +1,11 @@
+{
+  "paths": {
+    "raw_dir": "C:/Users/salma/Downloads/SEMICONDUCTOR PROJECT/raw_sources_full/raw_sources_full",
+    "spark_job": "C:/Users/salma/Downloads/SEMICONDUCTOR PROJECT/day9_pyspark/pyspark/spark_sensor_hourly.py",
+    "dbt_project": "C:/Users/salma/Downloads/SEMICONDUCTOR PROJECT/wafer_dbt/wafer_dbt",
+    "processed_dir": "C:/Users/salma/Downloads/SEMICONDUCTOR PROJECT/processed",
+    "powerbi_dir": "C:/Users/salma/Downloads/SEMICONDUCTOR PROJECT/powerbi_data"
+  },
+  "retries": 2,
+  "retry_delay_seconds": 10
+}

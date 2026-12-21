@@ -1,0 +1,26 @@
+Airflow validation (Apache Airflow 2.10.5 on Linux, isolated environment)
+
+$ airflow dags list-import-errors
+No data found                                  <- the DAG file has no import errors
+
+$ airflow dags list
+dag_id               | fileloc                                  | owners
+wafer_pipeline_daily | .../dags/wafer_pipeline_daily.py         | salma
+
+$ airflow tasks list wafer_pipeline_daily --tree
+<Task(PythonOperator): check_raw_files>
+    <Task(BashOperator): load_staging>
+        <Task(BashOperator): dbt_source_freshness>
+            <Task(BashOperator): dbt_run>
+                <Task(BashOperator): dbt_test>
+                    <Task(BashOperator): export_powerbi_data>
+        <Task(BashOperator): spark_sensor_hourly>
+            <Task(BashOperator): export_powerbi_data>
+
+$ airflow tasks test wafer_pipeline_daily check_raw_files 2026-12-18
+Marking task as SUCCESS. dag_id=wafer_pipeline_daily, task_id=check_raw_files
+
+$ airflow tasks test wafer_pipeline_daily dbt_source_freshness 2026-12-18
+Running command: cd ".../wafer_dbt" && dbt source freshness --profiles-dir .
+1 of 5 PASS freshness of staging.stg_defect_inspection ... 5 of 5 PASS freshness of staging.stg_sensor_logs
+Command exited with return code 0

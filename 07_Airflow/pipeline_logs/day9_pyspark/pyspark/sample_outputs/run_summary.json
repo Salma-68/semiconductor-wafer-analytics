@@ -1,0 +1,21 @@
+{
+  "writer": "spark",
+  "raw_lines": 65485,
+  "clean_readings": 65160,
+  "duplicates_removed": 325,
+  "sensor_faults": 162,
+  "missing_pressure": 325,
+  "converted_from_fahrenheit": 4333,
+  "hourly_rows": 65160,
+  "control_limit_breaches": 1741,
+  "unplanned_failures": 432,
+  "failures_with_prior_alert": 411,
+  "detection_rate_pct": 95.1,
+  "median_lead_hours": 9.6,
+  "min_lead_hours": 0.0,
+  "max_lead_hours": 23.4,
+  "alerts_followed_by_failure_within_window": 1738,
+  "alert_precision_pct": 99.8,
+  "lookback_hours": 24,
+  "control_limit_z": 3.0
+}

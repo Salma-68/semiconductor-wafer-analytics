@@ -1,0 +1,16 @@
+Control values: your Power BI measures must show these numbers with NO filters applied (from the pipeline output, sample dated 2026-12-19).
+
+Final Yield %                 90.44        First Pass Yield %          87.85       Scrap Rate %              9.56
+Throughput (Wafers)           53,049       Avg Cycle Time (min)        98.8
+Defect Count                  473,060      Defect Rate %               1.92        Defect Density (per cm2)  0.0126
+Availability % / Utilization  98.75        Performance %               100.00      Quality %                 90.44      OEE %  89.31
+Failures                      428          Unplanned Downtime (h)      675.8       MTBF (h)                  300.7      MTTR (Hours)  1.58
+Total lots                    2,139        On-Time %                   100.0       Lots Under Target         1,176      At-Risk Lots  613
+Target Variance               -383,478
+Rows Read                     201,682      Rows Rejected               1,765       Tests Passed 64 / Warned 6 / Failed 0
+One tool for a slicer test:   CC-02  OEE 80.12 %   MTBF 152.6 h
+
+Notes
+- Performance is 100% overall because the benchmark cycle time is the product average, so by construction it sits at about 100% in total (capped at 100%).
+- OEE here is computed from totals. The earlier EDA figure of 84.8% was an average of daily values; both are valid but they answer different questions. State which one your dashboard shows.
+- Target Variance is negative because overall yield (90.4%) is below the assumed 92% lot target.

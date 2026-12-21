@@ -1,0 +1,17 @@
+DEMO 1: a task fails once, the retry succeeds
+12:21:14  [dbt_source_freshness] attempt 1/3 started
+12:21:14  [dbt_source_freshness] FAILED attempt 1: simulated failure (--simulate-failure)
+12:21:14  [dbt_source_freshness] retrying in 2s
+12:21:16  [dbt_source_freshness] attempt 2/3 started
+12:21:19  [dbt_source_freshness] SUCCESS in 2.7s
+12:21:19  Pipeline finished in 5s: dbt_source_freshness=success
+
+DEMO 2: a task keeps failing -> alert, downstream tasks would be skipped
+12:21:20  [dbt_test] attempt 1/3 started
+12:21:20  [dbt_test] FAILED attempt 1: simulated failure (--simulate-failure)
+12:21:22  [dbt_test] attempt 2/3 started
+12:21:22  [dbt_test] FAILED attempt 2: simulated failure (--simulate-failure)
+12:21:24  [dbt_test] attempt 3/3 started
+12:21:24  [dbt_test] FAILED attempt 3: simulated failure (--simulate-failure)
+12:21:24  ALERT: task 'dbt_test' failed after 3 attempts. Downstream tasks will be skipped.
+12:21:24  Pipeline finished in 5s: dbt_test=failed

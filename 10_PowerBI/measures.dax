@@ -1,0 +1,92 @@
+// =====================================================================================
+// Power BI measures for the wafer dashboard. Create them in a table called "_Measures"
+// (Home > Enter data > name the table _Measures, then right-click it > New measure).
+// Table and column names match wafer_dashboard_data.xlsx. Format % measures as Percentage.
+// =====================================================================================
+
+// ---- 0. Calendar (New table) -------------------------------------------------------
+Calendar =
+ADDCOLUMNS(
+    CALENDAR(DATE(2026, 1, 1), DATE(2026, 6, 30)),
+    "Year", YEAR([Date]),
+    "Month No", MONTH([Date]),
+    "Month", FORMAT([Date], "yyyy-mm"),
+    "Week", WEEKNUM([Date], 21),
+    "Quarter", "Q" & QUARTER([Date])
+)
+
+// ---- 1. Yield, scrap, throughput, cycle time (kpi_production_summary) ----------------
+Final Yield % = DIVIDE(SUM(kpi_production_summary[good_units]), SUM(kpi_production_summary[units_in]))
+First Pass Yield % = DIVIDE(SUM(kpi_production_summary[first_pass_good_units]), SUM(kpi_production_summary[units_in]))
+Scrap Rate % = DIVIDE(SUM(kpi_production_summary[scrap_units]), SUM(kpi_production_summary[units_in]))
+Throughput (Wafers) = SUM(kpi_production_summary[wafers])
+Avg Cycle Time (min) = DIVIDE(SUM(kpi_production_summary[cycle_minutes_total]), SUM(kpi_production_summary[wafers]))
+Yield Target % = 0.92                                   // assumption: the lot target is 92% of units started
+Yield vs Target (pp) = ([Final Yield %] - [Yield Target %]) * 100
+
+// ---- 2. Defects (fact_defect_inspection joined to fact_wafer_production) ---------------
+Defect Count = SUM(fact_defect_inspection[defect_count])
+Defect Rate % = DIVIDE([Defect Count], SUM(fact_wafer_production[units_in]))                       // brief: defect count / units inspected
+Defect Density (per cm2) = DIVIDE([Defect Count], COUNTROWS(fact_wafer_production) * 706.86)        // 300 mm wafer = 706.86 cm2
+Cumulative Defect % =                                                                              // for the Pareto line
+VAR cur = [Defect Count]
+VAR allTypes = ALLSELECTED(dim_defect[defect_type])
+RETURN DIVIDE(SUMX(FILTER(allTypes, [Defect Count] >= cur), [Defect Count]), SUMX(allTypes, [Defect Count]))
+Critical + High Share % =
+DIVIDE(CALCULATE([Defect Count], fact_defect_inspection[severity] IN {"Critical", "High"}), [Defect Count])
+
+// ---- 3. Equipment (kpi_equipment_daily, fact_equipment_event) --------------------------
+Available Minutes = SUM(kpi_equipment_daily[available_minutes])
+Run Minutes = SUM(kpi_equipment_daily[run_minutes])
+Utilization % = DIVIDE([Run Minutes], [Available Minutes])                                         // brief: run minutes / available minutes
+Availability % = [Utilization %]                                                                   // no idle-time data, so the two are equal
+Performance % = MIN(1, DIVIDE(SUM(kpi_equipment_daily[benchmark_cycle_total]), SUM(kpi_equipment_daily[cycle_minutes_total])))
+Quality % = DIVIDE(SUM(kpi_equipment_daily[good_units]), SUM(kpi_equipment_daily[units_in]))
+OEE % = [Availability %] * [Performance %] * [Quality %]                                           // brief: availability x performance x quality
+Failures = SUM(kpi_equipment_daily[failures])
+Unplanned Downtime (h) = DIVIDE(SUM(kpi_equipment_daily[unplanned_downtime_minutes]), 60)
+Planned Downtime (h) = DIVIDE(SUM(kpi_equipment_daily[planned_downtime_minutes]), 60)
+Total Downtime (h) = [Unplanned Downtime (h)] + [Planned Downtime (h)]
+MTBF (h) = DIVIDE([Run Minutes] / 60, [Failures])
+MTTR (Hours) =                                                                                     // brief: repair hours / repair events
+DIVIDE(
+    CALCULATE(SUM(fact_equipment_event[repair_hours]), fact_equipment_event[event_type] = "Unplanned Failure"),
+    CALCULATE(COUNTROWS(fact_equipment_event), fact_equipment_event[event_type] = "Unplanned Failure")
+)
+
+// Downtime waterfall helper (New table) and its measure
+Downtime Bridge = DATATABLE("Step", STRING, "Order", INTEGER, {{"Available", 1}, {"Planned downtime", 2}, {"Unplanned downtime", 3}})
+Bridge Hours =
+SWITCH(SELECTEDVALUE('Downtime Bridge'[Step]),
+    "Available", [Available Minutes] / 60,
+    "Planned downtime", -[Planned Downtime (h)],
+    "Unplanned downtime", -[Unplanned Downtime (h)])
+
+// ---- 4. Sensors (sensor_hourly from the PySpark job) ----------------------------------
+Control Limit Breaches = SUM(sensor_hourly[has_control_limit_breach])
+Sensor Faults = SUM(sensor_hourly[has_sensor_fault])
+Avg Temperature (C) = AVERAGE(sensor_hourly[temp_avg])
+
+// ---- 5. Delivery (kpi_lot_delivery) ----------------------------------------------------
+Target Qty (pro-rated) = SUM(kpi_lot_delivery[target_qty_prorated])
+Actual Good Units (lots) = SUM(kpi_lot_delivery[actual_good_units])
+Target Variance = [Actual Good Units (lots)] - [Target Qty (pro-rated)]                            // brief: actual output - target output
+On-Time % = DIVIDE(SUM(kpi_lot_delivery[is_on_time]), COUNTROWS(kpi_lot_delivery))
+Lots Under Target = SUM(kpi_lot_delivery[under_target])
+At-Risk Lots = SUM(kpi_lot_delivery[at_risk])
+
+// ---- 6. Data quality monitor ---------------------------------------------------------------
+Rows Read = SUM(dq_row_flow[staging_rows])
+Rows Rejected = SUM(dq_row_flow[rejected_rows])
+Rejected % = DIVIDE([Rows Rejected], [Rows Read])
+Missing Keys =                                                                                     // wafers whose product, tool or date has no match
+COUNTROWS(FILTER(fact_wafer_production,
+    ISBLANK(RELATED(dim_product[product])) || ISBLANK(RELATED(dim_equipment[equipment])) || ISBLANK(RELATED(dim_date[date]))))
+Tests Passed = CALCULATE(COUNTROWS(audit_dq_result), audit_dq_result[status] = "PASS")
+Tests Warned = CALCULATE(COUNTROWS(audit_dq_result), audit_dq_result[status] = "WARN")
+Tests Failed = CALCULATE(COUNTROWS(audit_dq_result), audit_dq_result[status] = "FAIL")
+Last Pipeline Status =
+VAR lastId = CALCULATE(MAX(audit_pipeline_run[run_id]), audit_pipeline_run[task_id] = "PIPELINE")
+RETURN CALCULATE(MAX(audit_pipeline_run[status]), audit_pipeline_run[run_id] = lastId)
+Latest Refresh = "Refreshed: " & FORMAT(MAX(refresh_info[refreshed_at]), "yyyy-mm-dd hh:mm")
+Data Through = "Data through: " & FORMAT(MAX(fact_wafer_production[completion_timestamp]), "yyyy-mm-dd")

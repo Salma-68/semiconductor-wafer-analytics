@@ -1,0 +1,18 @@
+06:42:10  Running with dbt=1.7.20
+06:42:10  This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+06:42:10  Registered adapter: mysql=1.7.0
+06:42:10  Found 33 models, 70 tests, 13 sources, 1 exposure, 0 metrics, 377 macros, 0 groups, 0 semantic models
+06:42:10  
+06:42:10  Concurrency: 1 threads (target='dev')
+06:42:10  
+06:42:10  1 of 5 START freshness of staging.stg_defect_inspection ........................ [RUN]
+06:42:10  1 of 5 PASS freshness of staging.stg_defect_inspection ......................... [PASS in 0.04s]
+06:42:10  2 of 5 START freshness of staging.stg_maintenance_api .......................... [RUN]
+06:42:10  2 of 5 PASS freshness of staging.stg_maintenance_api ........................... [PASS in 0.01s]
+06:42:10  3 of 5 START freshness of staging.stg_orders_targets ........................... [RUN]
+06:42:10  3 of 5 PASS freshness of staging.stg_orders_targets ............................ [PASS in 0.01s]
+06:42:10  4 of 5 START freshness of staging.stg_production_system ........................ [RUN]
+06:42:10  4 of 5 PASS freshness of staging.stg_production_system ......................... [PASS in 0.02s]
+06:42:10  5 of 5 START freshness of staging.stg_sensor_logs .............................. [RUN]
+06:42:10  5 of 5 PASS freshness of staging.stg_sensor_logs ............................... [PASS in 0.02s]
+06:42:10  Done.

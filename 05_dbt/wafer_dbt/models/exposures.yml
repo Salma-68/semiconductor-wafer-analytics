@@ -1,0 +1,23 @@
+version: 2
+exposures:
+  - name: wafer_yield_dashboard
+    label: "Wafer Yield and Equipment Dashboard (Power BI)"
+    type: dashboard
+    maturity: high
+    owner:
+      name: Salma Beevi
+      email: your.email@example.com
+    description: "Five pages: Executive Overview, Yield and Quality, Equipment Performance, Production and Delivery, Data Quality Monitor."
+    depends_on:
+      - ref('kpi_production_summary')
+      - ref('kpi_defect_density')
+      - ref('kpi_equipment_daily')
+      - ref('kpi_lot_delivery')
+      - ref('dq_row_flow')
+      - ref('dq_rejected_summary')
+      - ref('fact_defect_inspection')
+      - ref('fact_sensor_reading')
+      - ref('dim_date')
+      - ref('dim_product')
+      - ref('dim_equipment')
+      - ref('dim_defect')

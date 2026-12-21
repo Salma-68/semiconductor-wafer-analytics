@@ -1,0 +1,23 @@
+version: 2
+models:
+  - name: kpi_production_summary
+    description: "Yield, first-pass yield, scrap and cycle time. Grain: date_key x product_key x equipment_key (KPIs K01, K02, K04, K05, K06)."
+    columns:
+      - name: date_key
+        tests: [not_null]
+  - name: kpi_defect_density
+    description: "Defects per cm2 by date and tool (KPI K03)."
+    columns:
+      - name: equipment_key
+        tests: [not_null]
+  - name: kpi_equipment_daily
+    description: "Availability, performance, quality and OEE by date and tool, plus downtime and failures for MTBF and MTTR (KPIs K07-K10). Assumptions are documented in the model."
+  - name: kpi_lot_delivery
+    description: "Per-lot delivery and production-target result, with the at_risk flag (KPIs K11 and K13). The target is pro-rated for lots that lost wafers in cleaning (is_partial_lot = 1)."
+    columns:
+      - name: lot_id
+        tests: [unique, not_null]
+  - name: dq_row_flow
+    description: "Rows read, rejected and clean per source (Data Quality Monitor page)."
+  - name: dq_rejected_summary
+    description: "Rejected, removed or held-back rows by source and rule (Data Quality Monitor page)."

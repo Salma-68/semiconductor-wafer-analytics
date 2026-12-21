@@ -1,0 +1,76 @@
+version: 2
+
+sources:
+  - name: staging
+    description: "Raw source files loaded as text into MySQL by load_staging.py (schema wafer_staging)."
+    schema: wafer_staging
+    loaded_at_field: _loaded_at
+    freshness:
+      warn_after: {count: 1, period: day}
+      error_after: {count: 7, period: day}
+    tables:
+      - name: stg_production_system
+        description: "Production system export (CSV): one row per wafer."
+        columns:
+          - name: wafer_no
+            tests:
+              - unique:
+                  config: {severity: warn}
+          - name: good_units
+            tests:
+              - not_null:
+                  config: {severity: warn}
+      - name: stg_defect_inspection
+        description: "Defect inspection results (Excel)."
+        columns:
+          - name: defect_id
+            tests:
+              - unique:
+                  config: {severity: warn}
+          - name: severity
+            tests:
+              - not_null:
+                  config: {severity: warn}
+      - name: stg_sensor_logs
+        description: "Equipment sensor log lines (pipe-delimited text)."
+      - name: stg_maintenance_api
+        description: "Maintenance events from the API (JSON)."
+        columns:
+          - name: event_id
+            tests:
+              - unique:
+                  config: {severity: warn}
+          - name: end_time
+            tests:
+              - not_null:
+                  config: {severity: warn}
+      - name: stg_orders_targets
+        description: "Customer orders and targets (Excel)."
+        columns:
+          - name: order_no
+            tests:
+              - unique:
+                  config: {severity: warn}
+          - name: priority
+            tests:
+              - not_null:
+                  config: {severity: warn}
+      - name: stg_master_equipment
+        description: "Equipment master list (Excel sheet)."
+        freshness: null
+      - name: stg_master_products
+        description: "Product master list (Excel sheet)."
+        freshness: null
+      - name: stg_master_defects
+        description: "Defect type master list (Excel sheet)."
+        freshness: null
+
+  - name: control
+    description: "wafer_dw: the star schema loaded directly from the generated CSVs. Used only to reconcile the pipeline output."
+    schema: wafer_dw
+    tables:
+      - name: fact_wafer_production
+      - name: fact_defect_inspection
+      - name: fact_sensor_reading
+      - name: fact_equipment_event
+      - name: fact_order_target

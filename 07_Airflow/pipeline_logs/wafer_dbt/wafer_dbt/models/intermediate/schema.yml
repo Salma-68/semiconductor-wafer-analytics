@@ -1,0 +1,39 @@
+version: 2
+models:
+  - name: int_wafer_validated
+    description: "All production rows with reject_rule set to the first rule broken (NULL = clean). Materialised as a table with an index on wafer_id."
+    columns:
+      - name: reject_rule
+        tests:
+          - accepted_values:
+              values: ['duplicate_wafer_no','good_units_not_null','good_units_le_units_in','completion_ge_release','unknown_tool','unknown_product']
+  - name: int_wafer_clean
+    description: "Clean wafers with cycle_minutes, completion_shift and date_key added."
+    columns:
+      - name: wafer_id
+        tests: [unique, not_null]
+  - name: int_defect_validated
+    description: "All defect rows with reject_rule."
+  - name: int_defect_clean
+    description: "Defects that passed all rules."
+    columns:
+      - name: inspection_id
+        tests: [unique, not_null]
+  - name: int_sensor_validated
+    description: "All sensor readings with Celsius temperature, quality flags and reject_rule (duplicates only)."
+  - name: int_sensor_clean
+    description: "Sensor readings after removing duplicates. Flagged readings are kept."
+  - name: int_event_validated
+    description: "All maintenance events with downtime_minutes and reject_rule (open events are held back)."
+  - name: int_event_clean
+    description: "Closed maintenance events."
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+  - name: int_order_validated
+    description: "All orders with reject_rule and a priority with missing values set to Unassigned."
+  - name: int_order_clean
+    description: "Orders that passed all rules."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]

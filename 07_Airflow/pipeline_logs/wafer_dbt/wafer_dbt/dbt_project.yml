@@ -1,0 +1,34 @@
+name: wafer_dbt
+version: "1.0.0"
+config-version: 2
+profile: wafer_dbt
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  start_date: "2026-01-01"        # first day of dim_date
+  end_date: "2026-06-30"          # last day of dim_date
+  temp_min_c: -50                 # engineering range for temperature (C)
+  temp_max_c: 200
+  pressure_min_kpa: 50
+  pressure_max_kpa: 150
+  vibration_max_mms: 10
+  wafer_area_cm2: 706.86          # 300 mm wafer
+  wafers_per_lot: 25
+
+models:
+  wafer_dbt:
+    staging:
+      +materialized: view
+      +schema: wafer_int
+    intermediate:
+      +materialized: view
+      +schema: wafer_int
+    marts:
+      +materialized: table
+    kpi:
+      +materialized: table

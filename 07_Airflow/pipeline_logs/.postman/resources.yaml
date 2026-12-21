@@ -1,0 +1,9 @@
+# Use this workspace to collaborate
+workspace:
+  id: fc86d956-20c4-4d82-8169-66808a175edf
+
+localResources:
+  environments:
+    - ../day11_api/api/postman/Wafer_API_local.postman_environment.json
+  collections:
+    - ../day11_api/api/postman/Wafer_KPI_API.postman_collection.json

@@ -1,0 +1,13 @@
+# Copy this file to %USERPROFILE%\.dbt\profiles.yml, or run dbt with  --profiles-dir .
+# Set the password in the terminal first (PowerShell):  $env:DBT_PASSWORD = "your_password"
+wafer_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: mysql
+      server: "{{ env_var('DB_HOST', 'localhost') }}"
+      port: 3306
+      schema: wafer_mart          # in MySQL a schema is a database; marts and KPI models are built here
+      username: "{{ env_var('DBT_USER', 'root') }}"
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      ssl_disabled: True

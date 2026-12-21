@@ -1,0 +1,103 @@
+version: 2
+models:
+  - name: dim_date
+    description: "Calendar dates crossed with shifts A, B and C (A 06:00-14:00, B 14:00-22:00, C 22:00-06:00). date_key = days since start x 3 + shift number."
+    columns:
+      - name: date_key
+        description: "Surrogate key."
+        tests: [unique, not_null]
+      - name: shift
+        tests:
+          - accepted_values: {values: ['A','B','C']}
+  - name: dim_product
+    description: "Products with technology node, package and customer segment."
+    columns:
+      - name: product_key
+        tests: [unique, not_null]
+  - name: dim_equipment
+    description: "Tools with type, process stage and fab area."
+    columns:
+      - name: equipment_key
+        tests: [unique, not_null]
+      - name: process_stage
+        tests:
+          - accepted_values: {values: ['Lithography','Etch','Deposition','Implant','Planarization','Inspection','Test']}
+  - name: dim_defect
+    description: "Defect types with category, default severity and probable cause."
+    columns:
+      - name: defect_key
+        tests: [unique, not_null]
+      - name: severity
+        tests:
+          - accepted_values: {values: ['Low','Medium','High','Critical']}
+  - name: fact_wafer_production
+    description: "One row per clean wafer. Grain: wafer."
+    columns:
+      - name: wafer_id
+        description: "Wafer ID (lot ID + wafer number)."
+        tests: [unique, not_null]
+      - name: lot_id
+        tests: [not_null]
+      - name: date_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_date'), field: date_key}
+      - name: product_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_product'), field: product_key}
+      - name: equipment_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_equipment'), field: equipment_key}
+  - name: fact_defect_inspection
+    description: "One row per defect record on a clean wafer."
+    columns:
+      - name: inspection_id
+        tests: [unique, not_null]
+      - name: wafer_id
+        tests:
+          - not_null
+          - relationships: {to: ref('fact_wafer_production'), field: wafer_id}
+      - name: defect_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_defect'), field: defect_key}
+      - name: severity
+        tests:
+          - accepted_values: {values: ['Low','Medium','High','Critical']}
+  - name: fact_equipment_event
+    description: "Closed maintenance events (planned and unplanned). Open events are held back."
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: equipment_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_equipment'), field: equipment_key}
+      - name: event_type
+        tests:
+          - accepted_values: {values: ['Planned Maintenance','Unplanned Failure']}
+  - name: fact_sensor_reading
+    description: "Sensor readings per tool every 2 hours, in Celsius, kPa and mm/s. Out-of-range and missing values are flagged, not removed."
+    columns:
+      - name: reading_id
+        tests: [unique, not_null]
+      - name: equipment_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_equipment'), field: equipment_key}
+  - name: fact_order_target
+    description: "One order per lot with due date, target quantity and priority (missing priority = Unassigned)."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: lot_id
+        tests:
+          - relationships: {to: ref('fact_wafer_production'), field: lot_id}
+      - name: product_key
+        tests:
+          - relationships: {to: ref('dim_product'), field: product_key}
+      - name: priority
+        tests:
+          - accepted_values: {values: ['High','Medium','Low','Unassigned']}

@@ -1,0 +1,176 @@
+newman
+
+Wafer KPI and Pipeline Status API
+
+❏ 1. Public
+↳ Health check (no key needed)
+  GET http://127.0.0.1:5055/health [200 OK, 253B, 41ms]
+  ✓  Status is 200
+  ✓  status ok and database up
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+❏ 2. KPI endpoints (happy path)
+↳ KPI summary (all data)
+  GET http://127.0.0.1:5055/api/v1/kpis/summary [200 OK, 465B, 51ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  Schema: numeric KPI fields
+  ✓  Yield is between 0 and 100 and first pass <= final
+  ✓  good_units never exceeds units_in
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+↳ KPI summary (filtered: shift C, March 2026)
+  GET http://127.0.0.1:5055/api/v1/kpis/summary?from=2026-03-01&to=2026-03-31&shift=C [200 OK, 478B, 27ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  Parameters are echoed back
+  ✓  Fewer wafers than the unfiltered summary
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+↳ KPI summary (one product and one tool)
+  GET http://127.0.0.1:5055/api/v1/kpis/summary?product=RF-PA-5G&equipment=WP-03 [200 OK, 468B, 70ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  Returns KPI numbers for the filter
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+↳ Yield by equipment (5 worst tools)
+  GET http://127.0.0.1:5055/api/v1/kpis/yield-by-equipment?limit=5&order=asc [200 OK, 864B, 29ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  Returns exactly 5 rows
+  ✓  Row schema
+  ✓  Sorted from lowest to highest yield
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+↳ OEE for one tool (CC-02)
+  GET http://127.0.0.1:5055/api/v1/kpis/equipment/CC-02/oee [200 OK, 461B, 41ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  OEE = availability x performance x quality (within rounding)
+  ✓  Reliability fields present
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+↳ Lots at risk (High priority)
+  GET http://127.0.0.1:5055/api/v1/lots/at-risk?priority=High&limit=5 [200 OK, 1.93kB, 44ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  At most 5 rows, all High priority
+  ✓  Each lot is under target with no buffer
+  ✓  total_matching is returned
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+↳ Pipeline status
+  GET http://127.0.0.1:5055/api/v1/pipeline/status [200 OK, 1.49kB, 73ms]
+  ✓  Status is 200
+  ✓  Envelope has data and meta
+  ✓  Five sources, each balanced
+  ✓  Rejected-by-rule list is not empty
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+  ✓  X-Response-Time-ms header is present
+
+❏ 3. Errors and security
+↳ No API key -> 401
+  GET http://127.0.0.1:5055/api/v1/kpis/summary [401 UNAUTHORIZED, 287B, 5ms]
+  ✓  Status is 401
+  ✓  Error body has code missing_api_key and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ Wrong API key -> 401
+  GET http://127.0.0.1:5055/api/v1/kpis/summary [401 UNAUTHORIZED, 274B, 4ms]
+  ✓  Status is 401
+  ✓  Error body has code invalid_api_key and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ Invalid date format -> 400
+  GET http://127.0.0.1:5055/api/v1/kpis/summary?from=2026-13-45 [400 BAD REQUEST, 285B, 3ms]
+  ✓  Status is 400
+  ✓  Error body has code invalid_parameter and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ from after to -> 400
+  GET http://127.0.0.1:5055/api/v1/kpis/summary?from=2026-06-01&to=2026-01-01 [400 BAD REQUEST, 280B, 3ms]
+  ✓  Status is 400
+  ✓  Error body has code invalid_parameter and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ limit out of range -> 400
+  GET http://127.0.0.1:5055/api/v1/kpis/yield-by-equipment?limit=0 [400 BAD REQUEST, 294B, 4ms]
+  ✓  Status is 400
+  ✓  Error body has code invalid_parameter and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ Invalid shift -> 400
+  GET http://127.0.0.1:5055/api/v1/kpis/summary?shift=Z [400 BAD REQUEST, 282B, 3ms]
+  ✓  Status is 400
+  ✓  Error body has code invalid_parameter and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ Unknown equipment -> 404
+  GET http://127.0.0.1:5055/api/v1/kpis/equipment/ZZ-99/oee [404 NOT FOUND, 273B, 21ms]
+  ✓  Status is 404
+  ✓  Error body has code not_found and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ Unknown product -> 404
+  GET http://127.0.0.1:5055/api/v1/kpis/summary?product=NOPE [404 NOT FOUND, 270B, 23ms]
+  ✓  Status is 404
+  ✓  Error body has code not_found and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ Unknown endpoint -> 404
+  GET http://127.0.0.1:5055/api/v1/does-not-exist [404 NOT FOUND, 257B, 3ms]
+  ✓  Status is 404
+  ✓  Error body has code not_found and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+↳ POST not allowed -> 405
+  POST http://127.0.0.1:5055/api/v1/kpis/summary [405 METHOD NOT ALLOWED, 280B, 3ms]
+  ✓  Status is 405
+  ✓  Error body has code method_not_allowed and a message
+  ✓  Response time is under 1000 ms
+  ✓  Content-Type is JSON
+
+┌─────────────────────────┬──────────────────┬──────────────────┐
+│                         │         executed │           failed │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              iterations │                1 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│                requests │               18 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│            test-scripts │               18 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│      prerequest-scripts │                0 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              assertions │               96 │                0 │
+├─────────────────────────┴──────────────────┴──────────────────┤
+│ total run duration: 841ms                                     │
+├───────────────────────────────────────────────────────────────┤
+│ total data received: 5.66kB (approx)                          │
+├───────────────────────────────────────────────────────────────┤
+│ average response time: 24ms [min: 3ms, max: 73ms, s.d.: 23ms] │
+└───────────────────────────────────────────────────────────────┘

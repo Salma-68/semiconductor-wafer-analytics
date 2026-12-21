@@ -1,0 +1,16 @@
+defect_key,defect_type,category,severity,probable_cause
+1,Particle,Contamination,Medium,Cleanroom particulates / chamber flaking
+2,Scratch,Mechanical,High,CMP pad or handling damage
+3,Micro-scratch,Mechanical,Low,CMP slurry agglomeration
+4,Bridging,Pattern,High,Lithography focus drift
+5,Open Circuit,Pattern,Critical,Etch under-etch
+6,Short Circuit,Pattern,Critical,Etch residue / metal bridging
+7,Void,Deposition,High,CVD gas flow instability
+8,Film Non-uniformity,Deposition,Medium,Chamber temperature gradient
+9,Overlay Error,Pattern,High,Stepper alignment drift
+10,Edge Chipping,Mechanical,Medium,Wafer handling / clamp wear
+11,Stain / Residue,Contamination,Low,Incomplete wet clean
+12,Dopant Variation,Implant,High,Implanter dose drift
+13,Pinhole,Deposition,Medium,Particle during deposition
+14,Probe Mark Damage,Test,Low,Probe card wear
+15,Crystal Defect,Material,Critical,Substrate quality

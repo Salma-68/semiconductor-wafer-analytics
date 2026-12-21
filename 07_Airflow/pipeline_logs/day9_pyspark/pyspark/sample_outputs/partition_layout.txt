@@ -1,0 +1,12 @@
+sensor_clean: 5430 files in 181 date folders
+sensor_hourly: 5430 files
+
+Layout: <dataset>/date=YYYY-MM-DD/equipment=<tool>/part-*.parquet
+sensor_hourly/date=2026-01-01/equipment=CC-01/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CC-02/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CC-03/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CC-04/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CC-05/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CP-01/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CP-02/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet
+sensor_hourly/date=2026-01-01/equipment=CP-03/part-00000-1f9206d8-525a-4e76-b541-e1f73fef90ad.c000.snappy.parquet

@@ -1,0 +1,13 @@
+run_id,dag_id,task_id,source_name,started_at,finished_at,status,rows_read,rows_loaded,rows_rejected,error_message
+1,wafer_pipeline_daily,check_raw_files,,12/18/2026 12:17,12/18/2026 12:17,SUCCESS,NULL,NULL,NULL,NULL
+2,wafer_pipeline_daily,load_staging,,12/18/2026 12:17,12/18/2026 12:17,SUCCESS,NULL,201739,NULL,NULL
+3,wafer_pipeline_daily,dbt_source_freshness,,12/18/2026 12:17,12/18/2026 12:18,SUCCESS,NULL,NULL,NULL,NULL
+4,wafer_pipeline_daily,dbt_run,PASS=33 WARN=0 ERROR=0 SKIP=0,12/18/2026 12:18,12/18/2026 12:18,SUCCESS,NULL,NULL,NULL,NULL
+5,wafer_pipeline_daily,dbt_test,PASS=64 WARN=6 ERROR=0 SKIP=0,12/18/2026 12:18,12/18/2026 12:18,SUCCESS,NULL,NULL,NULL,NULL
+6,wafer_pipeline_daily,spark_sensor_hourly,,12/18/2026 12:17,12/18/2026 12:20,SUCCESS,NULL,NULL,NULL,NULL
+7,wafer_pipeline_daily,export_powerbi_data,,12/18/2026 12:20,12/18/2026 12:21,SUCCESS,NULL,NULL,NULL,NULL
+8,wafer_pipeline_daily,PIPELINE,7/7 tasks ok,12/18/2026 12:17,12/18/2026 12:21,SUCCESS,NULL,NULL,NULL,NULL
+9,wafer_pipeline_daily,dbt_source_freshness,,12/18/2026 12:21,12/18/2026 12:21,SUCCESS,NULL,NULL,NULL,NULL
+10,wafer_pipeline_daily,PIPELINE,1/1 tasks ok,12/18/2026 12:21,12/18/2026 12:21,SUCCESS,NULL,NULL,NULL,NULL
+11,wafer_pipeline_daily,dbt_test,,12/18/2026 12:21,12/18/2026 12:21,FAILED,NULL,NULL,NULL,simulated failure (--simulate-failure)
+12,wafer_pipeline_daily,PIPELINE,0/1 tasks ok,12/18/2026 12:21,12/18/2026 12:21,FAILED,NULL,NULL,NULL,NULL

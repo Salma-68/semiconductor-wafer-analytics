@@ -1,0 +1,32 @@
+table,step,rows_affected,action
+production,tool_id trimmed and upper-cased,6,standardised
+production,stage converted to title case,6,standardised
+production,dates parsed (dd-mm-yyyy HH:MM and dd-Mon-yy),2037,standardised
+production,duplicate_wafer_no,12,removed (kept first)
+production,good_units_not_null,8,rejected
+production,good_units_le_units_in,5,rejected
+production,completion_ge_release,3,rejected
+production,unknown_tool,0,rejected
+production,unknown_product,0,rejected
+production,stage disagrees with dim_equipment after standardising,0,checked
+production,"fields added: cycle_minutes, completion_shift, date_key, yield_pct, first_pass_yield_pct, scrap_units, scrap_rate_pct",2009,engineered
+defect_inspection,wafer_not_in_production,3,rejected
+defect_inspection,parent_wafer_rejected,17,rejected
+defect_inspection,duplicate_defect_id,0,removed (kept first)
+defect_inspection,defect_type spelling normalised (case and hyphens),11,standardised
+defect_inspection,unknown_defect_type,0,rejected
+defect_inspection,missing severity filled from dim_defect (flag severity_imputed),8,imputed and flagged
+sensor_logs,unknown_tool,0,rejected
+sensor_logs,temperature converted from Fahrenheit to Celsius,167,standardised units
+sensor_logs,pressure missing ('NA'); kept as NULL with flag is_missing_pressure,12,flagged (not removed)
+sensor_logs,reading outside engineering range; kept with flag is_out_of_range,6,flagged (not removed)
+sensor_logs,duplicate_reading,12,removed (kept first)
+maintenance_api,unknown_tool,0,rejected
+maintenance_api,open_event_held,2,held back until end_time arrives
+maintenance_api,event_end_ge_start,0,rejected
+maintenance_api,"fields added: downtime_minutes, repair_hours; null failure_type set to NONE",43,engineered
+orders_targets,duplicate_order_no,0,removed (kept first)
+orders_targets,unknown_product,0,rejected
+orders_targets,lot_not_in_production,0,rejected
+orders_targets,missing priority set to 'Unassigned' (flag priority_missing),5,flagged
+orders_targets,"fields added: lot_completed_at, actual_good_units, target_variance, is_on_time, days_late",81,engineered

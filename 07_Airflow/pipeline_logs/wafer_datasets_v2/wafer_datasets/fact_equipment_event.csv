@@ -1,0 +1,823 @@
+event_id,equipment_key,event_type,event_start,event_end,downtime_minutes,failure_code,action
+1,13,Planned Maintenance,2026-01-01 03:00:00,2026-01-01 06:36:00,216,NONE,Scheduled preventive maintenance
+2,11,Planned Maintenance,2026-01-01 15:00:00,2026-01-01 16:09:00,69,NONE,Scheduled preventive maintenance
+3,2,Planned Maintenance,2026-01-01 15:00:00,2026-01-01 18:45:00,225,NONE,Scheduled preventive maintenance
+4,27,Unplanned Failure,2026-01-01 16:21:00,2026-01-01 18:11:00,110,MET-LENS,Cleaned and recalibrated lens
+5,24,Unplanned Failure,2026-01-01 18:28:00,2026-01-01 19:13:00,45,PRB-CARD,Replaced probe card
+6,26,Unplanned Failure,2026-01-01 21:15:00,2026-01-01 21:56:00,41,PRB-CARD,Replaced probe card
+7,3,Planned Maintenance,2026-01-02 01:00:00,2026-01-02 03:20:00,140,NONE,Scheduled preventive maintenance
+8,10,Planned Maintenance,2026-01-02 01:00:00,2026-01-02 03:05:00,125,NONE,Scheduled preventive maintenance
+9,16,Planned Maintenance,2026-01-02 06:00:00,2026-01-02 08:31:00,151,NONE,Scheduled preventive maintenance
+10,21,Planned Maintenance,2026-01-02 07:00:00,2026-01-02 10:18:00,198,NONE,Scheduled preventive maintenance
+11,17,Unplanned Failure,2026-01-02 09:27:00,2026-01-02 12:05:00,158,IMP-BEAM,Retuned ion beam
+12,14,Planned Maintenance,2026-01-02 15:00:00,2026-01-02 18:46:00,226,NONE,Scheduled preventive maintenance
+13,26,Unplanned Failure,2026-01-02 19:13:00,2026-01-02 20:14:00,61,PRB-CARD,Replaced probe card
+14,26,Planned Maintenance,2026-01-03 03:00:00,2026-01-03 06:44:00,224,NONE,Scheduled preventive maintenance
+15,9,Unplanned Failure,2026-01-03 06:48:00,2026-01-03 07:37:00,49,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+16,24,Unplanned Failure,2026-01-03 11:43:00,2026-01-03 12:31:00,48,PRB-CARD,Replaced probe card
+17,6,Unplanned Failure,2026-01-03 23:05:00,2026-01-04 03:34:00,269,ETCH-LEAK,Replaced chamber seal and leak-checked
+18,29,Planned Maintenance,2026-01-04 05:00:00,2026-01-04 08:54:00,234,NONE,Scheduled preventive maintenance
+19,15,Planned Maintenance,2026-01-04 06:00:00,2026-01-04 09:06:00,186,NONE,Scheduled preventive maintenance
+20,23,Planned Maintenance,2026-01-04 07:00:00,2026-01-04 10:56:00,236,NONE,Scheduled preventive maintenance
+21,15,Unplanned Failure,2026-01-04 10:01:00,2026-01-04 11:21:00,80,IMP-SOURCE,Replaced ion source
+22,4,Planned Maintenance,2026-01-04 11:00:00,2026-01-04 13:22:00,142,NONE,Scheduled preventive maintenance
+23,10,Unplanned Failure,2026-01-04 12:12:00,2026-01-04 12:58:00,46,CVD-HEATER,Replaced heater element
+24,17,Planned Maintenance,2026-01-04 15:00:00,2026-01-04 18:29:00,209,NONE,Scheduled preventive maintenance
+25,12,Planned Maintenance,2026-01-04 15:00:00,2026-01-04 18:22:00,202,NONE,Scheduled preventive maintenance
+26,5,Planned Maintenance,2026-01-04 15:00:00,2026-01-04 18:18:00,198,NONE,Scheduled preventive maintenance
+27,25,Planned Maintenance,2026-01-05 01:00:00,2026-01-05 02:48:00,108,NONE,Scheduled preventive maintenance
+28,6,Planned Maintenance,2026-01-05 01:00:00,2026-01-05 02:16:00,76,NONE,Scheduled preventive maintenance
+29,16,Unplanned Failure,2026-01-05 05:13:00,2026-01-05 06:47:00,94,IMP-SOURCE,Replaced ion source
+30,22,Planned Maintenance,2026-01-05 08:00:00,2026-01-05 09:07:00,67,NONE,Scheduled preventive maintenance
+31,1,Planned Maintenance,2026-01-05 10:00:00,2026-01-05 12:17:00,137,NONE,Scheduled preventive maintenance
+32,7,Planned Maintenance,2026-01-05 10:00:00,2026-01-05 13:32:00,212,NONE,Scheduled preventive maintenance
+33,28,Planned Maintenance,2026-01-05 12:00:00,2026-01-05 14:05:00,125,NONE,Scheduled preventive maintenance
+34,24,Planned Maintenance,2026-01-05 18:00:00,2026-01-05 20:56:00,176,NONE,Scheduled preventive maintenance
+35,9,Planned Maintenance,2026-01-05 19:00:00,2026-01-05 22:17:00,197,NONE,Scheduled preventive maintenance
+36,13,Unplanned Failure,2026-01-05 21:39:00,2026-01-06 00:12:00,153,CVD-HEATER,Replaced heater element
+37,19,Planned Maintenance,2026-01-06 08:00:00,2026-01-06 09:05:00,65,NONE,Scheduled preventive maintenance
+38,27,Planned Maintenance,2026-01-06 13:00:00,2026-01-06 15:21:00,141,NONE,Scheduled preventive maintenance
+39,8,Planned Maintenance,2026-01-06 18:00:00,2026-01-06 19:32:00,92,NONE,Scheduled preventive maintenance
+40,18,Planned Maintenance,2026-01-07 00:00:00,2026-01-07 03:07:00,187,NONE,Scheduled preventive maintenance
+41,20,Planned Maintenance,2026-01-07 03:00:00,2026-01-07 04:32:00,92,NONE,Scheduled preventive maintenance
+42,15,Unplanned Failure,2026-01-07 13:39:00,2026-01-07 14:08:00,29,IMP-BEAM,Retuned ion beam
+43,30,Planned Maintenance,2026-01-07 18:00:00,2026-01-07 19:47:00,107,NONE,Scheduled preventive maintenance
+44,19,Unplanned Failure,2026-01-07 21:31:00,2026-01-07 23:07:00,96,CMP-SLURRY,Flushed slurry line and replaced filter
+45,6,Unplanned Failure,2026-01-07 21:39:00,2026-01-07 22:24:00,45,ETCH-LEAK,Replaced chamber seal and leak-checked
+46,28,Unplanned Failure,2026-01-09 03:33:00,2026-01-09 05:42:00,129,MET-LENS,Cleaned and recalibrated lens
+47,17,Unplanned Failure,2026-01-09 07:19:00,2026-01-09 10:14:00,175,IMP-BEAM,Retuned ion beam
+48,26,Unplanned Failure,2026-01-09 07:39:00,2026-01-09 08:16:00,37,PRB-CARD,Replaced probe card
+49,28,Unplanned Failure,2026-01-09 09:37:00,2026-01-09 11:13:00,96,MET-STAGE,Recalibrated metrology stage
+50,20,Unplanned Failure,2026-01-10 05:24:00,2026-01-10 06:08:00,44,CMP-SLURRY,Flushed slurry line and replaced filter
+51,23,Unplanned Failure,2026-01-10 15:33:00,2026-01-10 16:14:00,41,PRB-CARD,Replaced probe card
+52,15,Unplanned Failure,2026-01-10 19:50:00,2026-01-10 20:38:00,48,IMP-SOURCE,Replaced ion source
+53,29,Unplanned Failure,2026-01-10 21:14:00,2026-01-10 21:45:00,31,MET-LENS,Cleaned and recalibrated lens
+54,26,Unplanned Failure,2026-01-11 06:20:00,2026-01-11 07:59:00,99,PRB-STAGE,Recalibrated prober stage
+55,26,Unplanned Failure,2026-01-11 07:11:00,2026-01-11 07:35:00,24,PRB-CARD,Replaced probe card
+56,4,Unplanned Failure,2026-01-11 15:30:00,2026-01-11 17:23:00,113,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+57,29,Unplanned Failure,2026-01-12 00:06:00,2026-01-12 00:45:00,39,MET-LENS,Cleaned and recalibrated lens
+58,10,Unplanned Failure,2026-01-12 02:46:00,2026-01-12 04:39:00,113,CVD-PUMP,Serviced vacuum pump
+59,11,Unplanned Failure,2026-01-12 12:29:00,2026-01-12 12:56:00,27,CVD-PUMP,Serviced vacuum pump
+60,13,Unplanned Failure,2026-01-12 17:12:00,2026-01-12 19:53:00,161,CVD-VALVE,Replaced valve and re-tested flow
+61,11,Unplanned Failure,2026-01-12 23:18:00,2026-01-13 01:12:00,114,CVD-VALVE,Replaced valve and re-tested flow
+62,15,Unplanned Failure,2026-01-13 04:05:00,2026-01-13 05:16:00,71,IMP-SOURCE,Replaced ion source
+63,14,Unplanned Failure,2026-01-13 16:00:00,2026-01-13 16:59:00,59,CVD-VALVE,Replaced valve and re-tested flow
+64,29,Unplanned Failure,2026-01-13 23:39:00,2026-01-14 00:50:00,71,MET-STAGE,Recalibrated metrology stage
+65,21,Unplanned Failure,2026-01-14 08:44:00,2026-01-14 09:55:00,71,CMP-PAD,Replaced polishing pad
+66,15,Unplanned Failure,2026-01-14 09:11:00,2026-01-14 16:14:00,423,IMP-BEAM,Retuned ion beam
+67,29,Unplanned Failure,2026-01-14 13:10:00,2026-01-14 14:27:00,77,MET-LENS,Cleaned and recalibrated lens
+68,22,Planned Maintenance,2026-01-15 04:00:00,2026-01-15 07:27:00,207,NONE,Scheduled preventive maintenance
+69,19,Unplanned Failure,2026-01-15 10:54:00,2026-01-15 11:42:00,48,CMP-HEAD,Replaced polishing head
+70,11,Planned Maintenance,2026-01-15 12:00:00,2026-01-15 13:08:00,68,NONE,Scheduled preventive maintenance
+71,2,Unplanned Failure,2026-01-15 13:59:00,2026-01-15 14:19:00,20,LITH-FOCUS,Recalibrated focus module
+72,13,Unplanned Failure,2026-01-15 15:55:00,2026-01-15 18:42:00,167,CVD-VALVE,Replaced valve and re-tested flow
+73,19,Planned Maintenance,2026-01-15 16:00:00,2026-01-15 17:53:00,113,NONE,Scheduled preventive maintenance
+74,14,Unplanned Failure,2026-01-15 16:03:00,2026-01-15 21:12:00,309,CVD-HEATER,Replaced heater element
+75,26,Planned Maintenance,2026-01-16 01:00:00,2026-01-16 02:13:00,73,NONE,Scheduled preventive maintenance
+76,6,Planned Maintenance,2026-01-16 02:00:00,2026-01-16 04:42:00,162,NONE,Scheduled preventive maintenance
+77,24,Planned Maintenance,2026-01-16 05:00:00,2026-01-16 06:08:00,68,NONE,Scheduled preventive maintenance
+78,30,Planned Maintenance,2026-01-16 05:00:00,2026-01-16 06:39:00,99,NONE,Scheduled preventive maintenance
+79,13,Planned Maintenance,2026-01-16 07:00:00,2026-01-16 09:43:00,163,NONE,Scheduled preventive maintenance
+80,15,Planned Maintenance,2026-01-16 12:00:00,2026-01-16 14:36:00,156,NONE,Scheduled preventive maintenance
+81,18,Unplanned Failure,2026-01-16 23:18:00,2026-01-17 00:36:00,78,CMP-HEAD,Replaced polishing head
+82,16,Planned Maintenance,2026-01-17 08:00:00,2026-01-17 10:38:00,158,NONE,Scheduled preventive maintenance
+83,9,Planned Maintenance,2026-01-17 12:00:00,2026-01-17 15:22:00,202,NONE,Scheduled preventive maintenance
+84,27,Planned Maintenance,2026-01-17 17:00:00,2026-01-17 20:14:00,194,NONE,Scheduled preventive maintenance
+85,3,Planned Maintenance,2026-01-18 06:00:00,2026-01-18 09:36:00,216,NONE,Scheduled preventive maintenance
+86,13,Unplanned Failure,2026-01-18 06:30:00,2026-01-18 07:14:00,44,CVD-PUMP,Serviced vacuum pump
+87,28,Planned Maintenance,2026-01-18 18:00:00,2026-01-18 20:59:00,179,NONE,Scheduled preventive maintenance
+88,14,Planned Maintenance,2026-01-19 16:00:00,2026-01-19 18:55:00,175,NONE,Scheduled preventive maintenance
+89,26,Unplanned Failure,2026-01-20 02:15:00,2026-01-20 02:54:00,39,PRB-STAGE,Recalibrated prober stage
+90,29,Unplanned Failure,2026-01-20 05:07:00,2026-01-20 07:07:00,120,MET-STAGE,Recalibrated metrology stage
+91,7,Planned Maintenance,2026-01-20 06:00:00,2026-01-20 07:08:00,68,NONE,Scheduled preventive maintenance
+92,29,Planned Maintenance,2026-01-20 06:00:00,2026-01-20 08:55:00,175,NONE,Scheduled preventive maintenance
+93,21,Planned Maintenance,2026-01-20 07:00:00,2026-01-20 09:25:00,145,NONE,Scheduled preventive maintenance
+94,17,Planned Maintenance,2026-01-20 08:00:00,2026-01-20 10:51:00,171,NONE,Scheduled preventive maintenance
+95,26,Unplanned Failure,2026-01-20 10:15:00,2026-01-20 11:35:00,80,PRB-CARD,Replaced probe card
+96,10,Planned Maintenance,2026-01-20 11:00:00,2026-01-20 13:29:00,149,NONE,Scheduled preventive maintenance
+97,21,Unplanned Failure,2026-01-20 12:30:00,2026-01-20 14:28:00,118,CMP-PAD,Replaced polishing pad
+98,7,Unplanned Failure,2026-01-20 15:19:00,2026-01-20 15:51:00,32,ETCH-RF,Replaced RF generator
+99,5,Planned Maintenance,2026-01-20 16:00:00,2026-01-20 18:56:00,176,NONE,Scheduled preventive maintenance
+100,1,Planned Maintenance,2026-01-20 17:00:00,2026-01-20 18:18:00,78,NONE,Scheduled preventive maintenance
+101,4,Planned Maintenance,2026-01-20 19:00:00,2026-01-20 21:58:00,178,NONE,Scheduled preventive maintenance
+102,12,Planned Maintenance,2026-01-21 02:00:00,2026-01-21 05:14:00,194,NONE,Scheduled preventive maintenance
+103,18,Planned Maintenance,2026-01-21 02:00:00,2026-01-21 04:46:00,166,NONE,Scheduled preventive maintenance
+104,25,Planned Maintenance,2026-01-21 03:00:00,2026-01-21 04:54:00,114,NONE,Scheduled preventive maintenance
+105,2,Planned Maintenance,2026-01-21 05:00:00,2026-01-21 07:56:00,176,NONE,Scheduled preventive maintenance
+106,20,Planned Maintenance,2026-01-21 08:00:00,2026-01-21 11:18:00,198,NONE,Scheduled preventive maintenance
+107,23,Planned Maintenance,2026-01-21 12:00:00,2026-01-21 15:01:00,181,NONE,Scheduled preventive maintenance
+108,8,Planned Maintenance,2026-01-21 17:00:00,2026-01-21 20:32:00,212,NONE,Scheduled preventive maintenance
+109,13,Unplanned Failure,2026-01-21 22:17:00,2026-01-22 00:46:00,149,CVD-VALVE,Replaced valve and re-tested flow
+110,29,Unplanned Failure,2026-01-22 01:54:00,2026-01-22 02:57:00,63,MET-STAGE,Recalibrated metrology stage
+111,19,Unplanned Failure,2026-01-22 02:05:00,2026-01-22 04:42:00,157,CMP-SLURRY,Flushed slurry line and replaced filter
+112,13,Unplanned Failure,2026-01-22 02:29:00,2026-01-22 02:53:00,24,CVD-HEATER,Replaced heater element
+113,28,Unplanned Failure,2026-01-22 20:45:00,2026-01-22 22:46:00,121,MET-LENS,Cleaned and recalibrated lens
+114,14,Unplanned Failure,2026-01-23 17:35:00,2026-01-23 18:35:00,60,CVD-PUMP,Serviced vacuum pump
+115,19,Unplanned Failure,2026-01-24 14:05:00,2026-01-24 17:38:00,213,CMP-PAD,Replaced polishing pad
+116,29,Unplanned Failure,2026-01-25 17:57:00,2026-01-25 18:54:00,57,MET-STAGE,Recalibrated metrology stage
+117,21,Unplanned Failure,2026-01-27 00:35:00,2026-01-27 01:22:00,47,CMP-PAD,Replaced polishing pad
+118,13,Unplanned Failure,2026-01-28 02:53:00,2026-01-28 03:20:00,27,CVD-PUMP,Serviced vacuum pump
+119,29,Unplanned Failure,2026-01-28 04:28:00,2026-01-28 05:08:00,40,MET-LENS,Cleaned and recalibrated lens
+120,21,Planned Maintenance,2026-01-29 09:00:00,2026-01-29 11:22:00,142,NONE,Scheduled preventive maintenance
+121,18,Unplanned Failure,2026-01-29 09:38:00,2026-01-29 10:20:00,42,CMP-PAD,Replaced polishing pad
+122,11,Planned Maintenance,2026-01-29 12:00:00,2026-01-29 14:00:00,120,NONE,Scheduled preventive maintenance
+123,20,Planned Maintenance,2026-01-29 12:00:00,2026-01-29 13:42:00,102,NONE,Scheduled preventive maintenance
+124,23,Planned Maintenance,2026-01-29 15:00:00,2026-01-29 16:51:00,111,NONE,Scheduled preventive maintenance
+125,18,Unplanned Failure,2026-01-29 21:04:00,2026-01-29 22:04:00,60,CMP-SLURRY,Flushed slurry line and replaced filter
+126,15,Unplanned Failure,2026-01-30 05:21:00,2026-01-30 06:12:00,51,IMP-BEAM,Retuned ion beam
+127,15,Planned Maintenance,2026-01-30 10:00:00,2026-01-30 13:08:00,188,NONE,Scheduled preventive maintenance
+128,5,Planned Maintenance,2026-01-30 10:00:00,2026-01-30 13:03:00,183,NONE,Scheduled preventive maintenance
+129,5,Unplanned Failure,2026-01-30 11:19:00,2026-01-30 12:50:00,91,ETCH-RF,Replaced RF generator
+130,2,Unplanned Failure,2026-01-30 13:18:00,2026-01-30 14:47:00,89,LITH-FOCUS,Recalibrated focus module
+131,18,Unplanned Failure,2026-01-30 13:23:00,2026-01-30 14:19:00,56,CMP-PAD,Replaced polishing pad
+132,10,Unplanned Failure,2026-01-30 18:17:00,2026-01-30 23:43:00,326,CVD-PUMP,Serviced vacuum pump
+133,24,Unplanned Failure,2026-01-31 00:03:00,2026-01-31 01:17:00,74,PRB-CARD,Replaced probe card
+134,13,Planned Maintenance,2026-01-31 02:00:00,2026-01-31 05:19:00,199,NONE,Scheduled preventive maintenance
+135,9,Planned Maintenance,2026-01-31 03:00:00,2026-01-31 06:43:00,223,NONE,Scheduled preventive maintenance
+136,26,Planned Maintenance,2026-01-31 05:00:00,2026-01-31 06:13:00,73,NONE,Scheduled preventive maintenance
+137,13,Unplanned Failure,2026-01-31 05:07:00,2026-01-31 05:40:00,33,CVD-VALVE,Replaced valve and re-tested flow
+138,19,Unplanned Failure,2026-01-31 05:23:00,2026-01-31 07:55:00,152,CMP-PAD,Replaced polishing pad
+139,30,Planned Maintenance,2026-01-31 07:00:00,2026-01-31 08:00:00,60,NONE,Scheduled preventive maintenance
+140,17,Planned Maintenance,2026-01-31 08:00:00,2026-01-31 10:12:00,132,NONE,Scheduled preventive maintenance
+141,19,Unplanned Failure,2026-01-31 08:45:00,2026-01-31 10:34:00,109,CMP-SLURRY,Flushed slurry line and replaced filter
+142,4,Planned Maintenance,2026-01-31 09:00:00,2026-01-31 12:23:00,203,NONE,Scheduled preventive maintenance
+143,2,Planned Maintenance,2026-01-31 10:00:00,2026-01-31 13:01:00,181,NONE,Scheduled preventive maintenance
+144,1,Planned Maintenance,2026-01-31 12:00:00,2026-01-31 15:08:00,188,NONE,Scheduled preventive maintenance
+145,28,Planned Maintenance,2026-01-31 17:00:00,2026-01-31 18:19:00,79,NONE,Scheduled preventive maintenance
+146,24,Planned Maintenance,2026-01-31 18:00:00,2026-01-31 19:35:00,95,NONE,Scheduled preventive maintenance
+147,29,Planned Maintenance,2026-01-31 18:00:00,2026-01-31 19:27:00,87,NONE,Scheduled preventive maintenance
+148,21,Unplanned Failure,2026-01-31 21:37:00,2026-01-31 22:24:00,47,CMP-HEAD,Replaced polishing head
+149,18,Planned Maintenance,2026-02-01 00:00:00,2026-02-01 03:43:00,223,NONE,Scheduled preventive maintenance
+150,12,Unplanned Failure,2026-02-01 08:05:00,2026-02-01 11:27:00,202,CVD-PUMP,Serviced vacuum pump
+151,21,Unplanned Failure,2026-02-01 10:49:00,2026-02-01 12:59:00,130,CMP-HEAD,Replaced polishing head
+152,27,Planned Maintenance,2026-02-01 12:00:00,2026-02-01 14:54:00,174,NONE,Scheduled preventive maintenance
+153,6,Planned Maintenance,2026-02-02 00:00:00,2026-02-02 01:45:00,105,NONE,Scheduled preventive maintenance
+154,22,Planned Maintenance,2026-02-02 01:00:00,2026-02-02 02:37:00,97,NONE,Scheduled preventive maintenance
+155,3,Planned Maintenance,2026-02-02 01:00:00,2026-02-02 02:41:00,101,NONE,Scheduled preventive maintenance
+156,25,Planned Maintenance,2026-02-02 04:00:00,2026-02-02 07:21:00,201,NONE,Scheduled preventive maintenance
+157,10,Planned Maintenance,2026-02-02 07:00:00,2026-02-02 10:26:00,206,NONE,Scheduled preventive maintenance
+158,1,Unplanned Failure,2026-02-02 16:02:00,2026-02-02 17:41:00,99,LITH-LASER,Replaced laser source
+159,13,Unplanned Failure,2026-02-02 16:14:00,2026-02-02 20:01:00,227,CVD-PUMP,Serviced vacuum pump
+160,12,Planned Maintenance,2026-02-02 19:00:00,2026-02-02 21:25:00,145,NONE,Scheduled preventive maintenance
+161,29,Unplanned Failure,2026-02-03 02:24:00,2026-02-03 03:22:00,58,MET-STAGE,Recalibrated metrology stage
+162,8,Planned Maintenance,2026-02-03 03:00:00,2026-02-03 04:36:00,96,NONE,Scheduled preventive maintenance
+163,11,Unplanned Failure,2026-02-03 04:03:00,2026-02-03 07:25:00,202,CVD-HEATER,Replaced heater element
+164,11,Unplanned Failure,2026-02-03 05:15:00,2026-02-03 06:02:00,47,CVD-HEATER,Replaced heater element
+165,14,Planned Maintenance,2026-02-03 06:00:00,2026-02-03 09:15:00,195,NONE,Scheduled preventive maintenance
+166,16,Planned Maintenance,2026-02-03 08:00:00,2026-02-03 09:12:00,72,NONE,Scheduled preventive maintenance
+167,25,Unplanned Failure,2026-02-03 16:38:00,2026-02-03 17:18:00,40,PRB-CARD,Replaced probe card
+168,3,Unplanned Failure,2026-02-03 19:59:00,2026-02-03 21:09:00,70,LITH-LASER,Replaced laser source
+169,6,Unplanned Failure,2026-02-04 04:50:00,2026-02-04 07:13:00,143,ETCH-RF,Replaced RF generator
+170,7,Planned Maintenance,2026-02-04 15:00:00,2026-02-04 17:13:00,133,NONE,Scheduled preventive maintenance
+171,25,Unplanned Failure,2026-02-04 16:55:00,2026-02-04 17:42:00,47,PRB-CARD,Replaced probe card
+172,19,Planned Maintenance,2026-02-04 19:00:00,2026-02-04 22:09:00,189,NONE,Scheduled preventive maintenance
+173,14,Unplanned Failure,2026-02-04 19:06:00,2026-02-04 20:05:00,59,CVD-HEATER,Replaced heater element
+174,24,Unplanned Failure,2026-02-04 22:36:00,2026-02-05 00:10:00,94,PRB-STAGE,Recalibrated prober stage
+175,24,Unplanned Failure,2026-02-05 13:26:00,2026-02-05 15:17:00,111,PRB-STAGE,Recalibrated prober stage
+176,5,Unplanned Failure,2026-02-06 09:35:00,2026-02-06 10:11:00,36,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+177,29,Unplanned Failure,2026-02-06 18:16:00,2026-02-06 19:30:00,74,MET-STAGE,Recalibrated metrology stage
+178,11,Unplanned Failure,2026-02-06 23:55:00,2026-02-07 01:11:00,76,CVD-PUMP,Serviced vacuum pump
+179,25,Unplanned Failure,2026-02-07 02:23:00,2026-02-07 02:45:00,22,PRB-STAGE,Recalibrated prober stage
+180,19,Unplanned Failure,2026-02-07 23:14:00,2026-02-07 23:49:00,35,CMP-PAD,Replaced polishing pad
+181,14,Unplanned Failure,2026-02-08 22:46:00,2026-02-08 23:36:00,50,CVD-VALVE,Replaced valve and re-tested flow
+182,7,Unplanned Failure,2026-02-09 02:31:00,2026-02-09 03:25:00,54,ETCH-LEAK,Replaced chamber seal and leak-checked
+183,17,Unplanned Failure,2026-02-09 05:47:00,2026-02-09 06:12:00,25,IMP-BEAM,Retuned ion beam
+184,7,Unplanned Failure,2026-02-09 15:26:00,2026-02-09 21:48:00,382,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+185,15,Unplanned Failure,2026-02-10 21:50:00,2026-02-10 22:23:00,33,IMP-SOURCE,Replaced ion source
+186,15,Unplanned Failure,2026-02-10 21:52:00,2026-02-10 22:20:00,28,IMP-BEAM,Retuned ion beam
+187,7,Unplanned Failure,2026-02-10 22:02:00,2026-02-10 22:59:00,57,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+188,12,Unplanned Failure,2026-02-11 14:48:00,2026-02-11 15:03:00,15,CVD-PUMP,Serviced vacuum pump
+189,10,Unplanned Failure,2026-02-11 18:53:00,2026-02-11 19:57:00,64,CVD-HEATER,Replaced heater element
+190,8,Unplanned Failure,2026-02-11 21:29:00,2026-02-11 22:03:00,34,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+191,29,Unplanned Failure,2026-02-12 01:29:00,2026-02-12 10:40:00,551,MET-STAGE,Recalibrated metrology stage
+192,30,Planned Maintenance,2026-02-12 05:00:00,2026-02-12 08:55:00,235,NONE,Scheduled preventive maintenance
+193,7,Planned Maintenance,2026-02-12 10:00:00,2026-02-12 12:11:00,131,NONE,Scheduled preventive maintenance
+194,20,Planned Maintenance,2026-02-12 11:00:00,2026-02-12 14:53:00,233,NONE,Scheduled preventive maintenance
+195,26,Planned Maintenance,2026-02-12 15:00:00,2026-02-12 17:22:00,142,NONE,Scheduled preventive maintenance
+196,16,Unplanned Failure,2026-02-12 16:02:00,2026-02-12 18:13:00,131,IMP-BEAM,Retuned ion beam
+197,27,Planned Maintenance,2026-02-12 18:00:00,2026-02-12 19:11:00,71,NONE,Scheduled preventive maintenance
+198,26,Unplanned Failure,2026-02-12 18:49:00,2026-02-12 19:40:00,51,PRB-CARD,Replaced probe card
+199,10,Planned Maintenance,2026-02-13 01:00:00,2026-02-13 03:36:00,156,NONE,Scheduled preventive maintenance
+200,3,Planned Maintenance,2026-02-13 02:00:00,2026-02-13 04:53:00,173,NONE,Scheduled preventive maintenance
+201,23,Unplanned Failure,2026-02-13 03:53:00,2026-02-13 05:48:00,115,PRB-STAGE,Recalibrated prober stage
+202,16,Planned Maintenance,2026-02-13 05:00:00,2026-02-13 06:43:00,103,NONE,Scheduled preventive maintenance
+203,24,Unplanned Failure,2026-02-13 05:44:00,2026-02-13 09:52:00,248,PRB-CARD,Replaced probe card
+204,8,Planned Maintenance,2026-02-13 09:00:00,2026-02-13 10:59:00,119,NONE,Scheduled preventive maintenance
+205,24,Planned Maintenance,2026-02-13 14:00:00,2026-02-13 15:35:00,95,NONE,Scheduled preventive maintenance
+206,19,Planned Maintenance,2026-02-13 15:00:00,2026-02-13 16:50:00,110,NONE,Scheduled preventive maintenance
+207,4,Planned Maintenance,2026-02-13 16:00:00,2026-02-13 19:23:00,203,NONE,Scheduled preventive maintenance
+208,13,Unplanned Failure,2026-02-13 16:59:00,2026-02-13 18:34:00,95,CVD-HEATER,Replaced heater element
+209,14,Planned Maintenance,2026-02-14 00:00:00,2026-02-14 01:41:00,101,NONE,Scheduled preventive maintenance
+210,21,Unplanned Failure,2026-02-14 07:07:00,2026-02-14 09:01:00,114,CMP-PAD,Replaced polishing pad
+211,29,Planned Maintenance,2026-02-14 11:00:00,2026-02-14 14:15:00,195,NONE,Scheduled preventive maintenance
+212,11,Unplanned Failure,2026-02-14 14:52:00,2026-02-14 15:40:00,48,CVD-PUMP,Serviced vacuum pump
+213,6,Planned Maintenance,2026-02-14 16:00:00,2026-02-14 18:45:00,165,NONE,Scheduled preventive maintenance
+214,15,Planned Maintenance,2026-02-14 17:00:00,2026-02-14 19:17:00,137,NONE,Scheduled preventive maintenance
+215,12,Unplanned Failure,2026-02-14 19:26:00,2026-02-14 21:05:00,99,CVD-VALVE,Replaced valve and re-tested flow
+216,23,Planned Maintenance,2026-02-15 05:00:00,2026-02-15 08:38:00,218,NONE,Scheduled preventive maintenance
+217,3,Unplanned Failure,2026-02-15 05:58:00,2026-02-15 06:57:00,59,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+218,5,Planned Maintenance,2026-02-15 08:00:00,2026-02-15 10:06:00,126,NONE,Scheduled preventive maintenance
+219,2,Planned Maintenance,2026-02-15 11:00:00,2026-02-15 12:50:00,110,NONE,Scheduled preventive maintenance
+220,17,Planned Maintenance,2026-02-15 14:00:00,2026-02-15 15:54:00,114,NONE,Scheduled preventive maintenance
+221,1,Planned Maintenance,2026-02-15 14:00:00,2026-02-15 15:36:00,96,NONE,Scheduled preventive maintenance
+222,29,Unplanned Failure,2026-02-15 15:06:00,2026-02-15 16:13:00,67,MET-STAGE,Recalibrated metrology stage
+223,21,Planned Maintenance,2026-02-15 19:00:00,2026-02-15 21:48:00,168,NONE,Scheduled preventive maintenance
+224,18,Planned Maintenance,2026-02-16 02:00:00,2026-02-16 04:31:00,151,NONE,Scheduled preventive maintenance
+225,22,Planned Maintenance,2026-02-16 03:00:00,2026-02-16 04:24:00,84,NONE,Scheduled preventive maintenance
+226,13,Planned Maintenance,2026-02-16 04:00:00,2026-02-16 07:18:00,198,NONE,Scheduled preventive maintenance
+227,28,Planned Maintenance,2026-02-16 07:00:00,2026-02-16 10:53:00,233,NONE,Scheduled preventive maintenance
+228,9,Planned Maintenance,2026-02-16 09:00:00,2026-02-16 11:19:00,139,NONE,Scheduled preventive maintenance
+229,12,Planned Maintenance,2026-02-16 11:00:00,2026-02-16 13:09:00,129,NONE,Scheduled preventive maintenance
+230,24,Unplanned Failure,2026-02-16 12:40:00,2026-02-16 16:08:00,208,PRB-CARD,Replaced probe card
+231,11,Planned Maintenance,2026-02-17 09:00:00,2026-02-17 11:31:00,151,NONE,Scheduled preventive maintenance
+232,17,Unplanned Failure,2026-02-17 10:41:00,2026-02-17 12:43:00,122,IMP-SOURCE,Replaced ion source
+233,9,Unplanned Failure,2026-02-17 11:14:00,2026-02-17 13:17:00,123,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+234,9,Unplanned Failure,2026-02-17 22:13:00,2026-02-18 03:52:00,339,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+235,18,Unplanned Failure,2026-02-18 05:07:00,2026-02-18 07:02:00,115,CMP-HEAD,Replaced polishing head
+236,24,Unplanned Failure,2026-02-18 08:30:00,2026-02-18 09:40:00,70,PRB-STAGE,Recalibrated prober stage
+237,25,Planned Maintenance,2026-02-18 19:00:00,2026-02-18 22:05:00,185,NONE,Scheduled preventive maintenance
+238,15,Unplanned Failure,2026-02-18 19:57:00,2026-02-18 22:01:00,124,IMP-BEAM,Retuned ion beam
+239,18,Unplanned Failure,2026-02-18 23:20:00,2026-02-18 23:45:00,25,CMP-SLURRY,Flushed slurry line and replaced filter
+240,17,Unplanned Failure,2026-02-19 15:24:00,2026-02-19 17:19:00,115,IMP-BEAM,Retuned ion beam
+241,29,Unplanned Failure,2026-02-20 09:42:00,2026-02-20 10:41:00,59,MET-STAGE,Recalibrated metrology stage
+242,21,Unplanned Failure,2026-02-21 11:20:00,2026-02-21 12:04:00,44,CMP-SLURRY,Flushed slurry line and replaced filter
+243,16,Unplanned Failure,2026-02-21 17:52:00,2026-02-21 18:28:00,36,IMP-SOURCE,Replaced ion source
+244,15,Unplanned Failure,2026-02-23 11:53:00,2026-02-23 14:24:00,151,IMP-SOURCE,Replaced ion source
+245,28,Unplanned Failure,2026-02-25 05:49:00,2026-02-25 06:50:00,61,MET-LENS,Cleaned and recalibrated lens
+246,24,Unplanned Failure,2026-02-25 23:14:00,2026-02-25 23:58:00,44,PRB-STAGE,Recalibrated prober stage
+247,23,Unplanned Failure,2026-02-26 03:42:00,2026-02-26 03:57:00,15,PRB-CARD,Replaced probe card
+248,21,Planned Maintenance,2026-02-26 11:00:00,2026-02-26 13:46:00,166,NONE,Scheduled preventive maintenance
+249,19,Planned Maintenance,2026-02-27 09:00:00,2026-02-27 12:33:00,213,NONE,Scheduled preventive maintenance
+250,26,Planned Maintenance,2026-02-27 09:00:00,2026-02-27 11:06:00,126,NONE,Scheduled preventive maintenance
+251,2,Unplanned Failure,2026-02-27 11:57:00,2026-02-27 12:54:00,57,LITH-LASER,Replaced laser source
+252,15,Planned Maintenance,2026-02-28 00:00:00,2026-02-28 02:58:00,178,NONE,Scheduled preventive maintenance
+253,29,Unplanned Failure,2026-02-28 02:42:00,2026-02-28 04:54:00,132,MET-STAGE,Recalibrated metrology stage
+254,20,Planned Maintenance,2026-02-28 04:00:00,2026-02-28 07:48:00,228,NONE,Scheduled preventive maintenance
+255,18,Planned Maintenance,2026-02-28 05:00:00,2026-02-28 06:43:00,103,NONE,Scheduled preventive maintenance
+256,14,Unplanned Failure,2026-02-28 10:34:00,2026-02-28 11:31:00,57,CVD-VALVE,Replaced valve and re-tested flow
+257,16,Planned Maintenance,2026-02-28 14:00:00,2026-02-28 17:07:00,187,NONE,Scheduled preventive maintenance
+258,24,Planned Maintenance,2026-02-28 19:00:00,2026-02-28 20:30:00,90,NONE,Scheduled preventive maintenance
+259,29,Unplanned Failure,2026-02-28 22:55:00,2026-02-28 23:27:00,32,MET-LENS,Cleaned and recalibrated lens
+260,23,Planned Maintenance,2026-03-01 00:00:00,2026-03-01 02:31:00,151,NONE,Scheduled preventive maintenance
+261,7,Unplanned Failure,2026-03-01 00:48:00,2026-03-01 03:12:00,144,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+262,11,Planned Maintenance,2026-03-01 01:00:00,2026-03-01 04:21:00,201,NONE,Scheduled preventive maintenance
+263,8,Planned Maintenance,2026-03-01 04:00:00,2026-03-01 05:21:00,81,NONE,Scheduled preventive maintenance
+264,11,Unplanned Failure,2026-03-01 10:19:00,2026-03-01 11:01:00,42,CVD-VALVE,Replaced valve and re-tested flow
+265,17,Planned Maintenance,2026-03-01 12:00:00,2026-03-01 13:58:00,118,NONE,Scheduled preventive maintenance
+266,11,Unplanned Failure,2026-03-01 14:11:00,2026-03-01 15:17:00,66,CVD-VALVE,Replaced valve and re-tested flow
+267,26,Unplanned Failure,2026-03-01 14:25:00,2026-03-01 19:14:00,289,PRB-CARD,Replaced probe card
+268,14,Planned Maintenance,2026-03-01 15:00:00,2026-03-01 17:41:00,161,NONE,Scheduled preventive maintenance
+269,9,Planned Maintenance,2026-03-01 17:00:00,2026-03-01 20:03:00,183,NONE,Scheduled preventive maintenance
+270,22,Planned Maintenance,2026-03-01 17:00:00,2026-03-01 18:18:00,78,NONE,Scheduled preventive maintenance
+271,11,Unplanned Failure,2026-03-01 21:04:00,2026-03-01 22:02:00,58,CVD-VALVE,Replaced valve and re-tested flow
+272,3,Unplanned Failure,2026-03-02 01:26:00,2026-03-02 04:14:00,168,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+273,21,Unplanned Failure,2026-03-02 03:47:00,2026-03-02 04:34:00,47,CMP-PAD,Replaced polishing pad
+274,30,Planned Maintenance,2026-03-02 07:00:00,2026-03-02 08:15:00,75,NONE,Scheduled preventive maintenance
+275,4,Planned Maintenance,2026-03-02 09:00:00,2026-03-02 11:43:00,163,NONE,Scheduled preventive maintenance
+276,7,Planned Maintenance,2026-03-02 14:00:00,2026-03-02 17:38:00,218,NONE,Scheduled preventive maintenance
+277,2,Planned Maintenance,2026-03-02 16:00:00,2026-03-02 18:07:00,127,NONE,Scheduled preventive maintenance
+278,3,Planned Maintenance,2026-03-02 16:00:00,2026-03-02 17:02:00,62,NONE,Scheduled preventive maintenance
+279,10,Planned Maintenance,2026-03-02 18:00:00,2026-03-02 20:35:00,155,NONE,Scheduled preventive maintenance
+280,27,Planned Maintenance,2026-03-02 18:00:00,2026-03-02 20:19:00,139,NONE,Scheduled preventive maintenance
+281,28,Planned Maintenance,2026-03-02 19:00:00,2026-03-02 22:20:00,200,NONE,Scheduled preventive maintenance
+282,29,Planned Maintenance,2026-03-02 19:00:00,2026-03-02 22:37:00,217,NONE,Scheduled preventive maintenance
+283,12,Planned Maintenance,2026-03-03 08:00:00,2026-03-03 10:21:00,141,NONE,Scheduled preventive maintenance
+284,1,Planned Maintenance,2026-03-03 09:00:00,2026-03-03 12:49:00,229,NONE,Scheduled preventive maintenance
+285,6,Planned Maintenance,2026-03-03 14:00:00,2026-03-03 17:18:00,198,NONE,Scheduled preventive maintenance
+286,25,Planned Maintenance,2026-03-03 16:00:00,2026-03-03 17:41:00,101,NONE,Scheduled preventive maintenance
+287,27,Unplanned Failure,2026-03-04 00:49:00,2026-03-04 02:06:00,77,MET-STAGE,Recalibrated metrology stage
+288,3,Unplanned Failure,2026-03-04 01:29:00,2026-03-04 06:23:00,294,LITH-FOCUS,Recalibrated focus module
+289,13,Planned Maintenance,2026-03-04 10:00:00,2026-03-04 12:13:00,133,NONE,Scheduled preventive maintenance
+290,5,Planned Maintenance,2026-03-04 14:00:00,2026-03-04 16:50:00,170,NONE,Scheduled preventive maintenance
+291,11,Unplanned Failure,2026-03-04 17:30:00,2026-03-04 18:28:00,58,CVD-HEATER,Replaced heater element
+292,15,Unplanned Failure,2026-03-04 17:31:00,2026-03-04 19:48:00,137,IMP-SOURCE,Replaced ion source
+293,1,Unplanned Failure,2026-03-05 14:40:00,2026-03-05 15:29:00,49,LITH-FOCUS,Recalibrated focus module
+294,12,Unplanned Failure,2026-03-05 19:12:00,2026-03-05 22:43:00,211,CVD-VALVE,Replaced valve and re-tested flow
+295,12,Unplanned Failure,2026-03-06 00:06:00,2026-03-06 01:37:00,91,CVD-PUMP,Serviced vacuum pump
+296,12,Unplanned Failure,2026-03-06 06:54:00,2026-03-06 08:00:00,66,CVD-VALVE,Replaced valve and re-tested flow
+297,25,Unplanned Failure,2026-03-07 09:47:00,2026-03-07 11:33:00,106,PRB-CARD,Replaced probe card
+298,29,Unplanned Failure,2026-03-07 15:20:00,2026-03-07 17:02:00,102,MET-LENS,Cleaned and recalibrated lens
+299,24,Unplanned Failure,2026-03-07 16:44:00,2026-03-07 17:19:00,35,PRB-CARD,Replaced probe card
+300,30,Unplanned Failure,2026-03-07 18:16:00,2026-03-07 19:54:00,98,MET-LENS,Cleaned and recalibrated lens
+301,28,Unplanned Failure,2026-03-07 19:00:00,2026-03-07 19:40:00,40,MET-LENS,Cleaned and recalibrated lens
+302,29,Unplanned Failure,2026-03-08 00:06:00,2026-03-08 01:41:00,95,MET-STAGE,Recalibrated metrology stage
+303,30,Unplanned Failure,2026-03-08 20:28:00,2026-03-08 21:36:00,68,MET-LENS,Cleaned and recalibrated lens
+304,2,Unplanned Failure,2026-03-10 07:02:00,2026-03-10 08:09:00,67,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+305,18,Unplanned Failure,2026-03-10 16:57:00,2026-03-10 18:50:00,113,CMP-PAD,Replaced polishing pad
+306,18,Unplanned Failure,2026-03-11 06:27:00,2026-03-11 07:22:00,55,CMP-SLURRY,Flushed slurry line and replaced filter
+307,13,Unplanned Failure,2026-03-11 21:42:00,2026-03-11 23:16:00,94,CVD-VALVE,Replaced valve and re-tested flow
+308,10,Planned Maintenance,2026-03-12 02:00:00,2026-03-12 05:04:00,184,NONE,Scheduled preventive maintenance
+309,28,Planned Maintenance,2026-03-12 05:00:00,2026-03-12 07:28:00,148,NONE,Scheduled preventive maintenance
+310,18,Planned Maintenance,2026-03-12 08:00:00,2026-03-12 09:02:00,62,NONE,Scheduled preventive maintenance
+311,29,Planned Maintenance,2026-03-12 09:00:00,2026-03-12 10:03:00,63,NONE,Scheduled preventive maintenance
+312,5,Planned Maintenance,2026-03-12 09:00:00,2026-03-12 10:25:00,85,NONE,Scheduled preventive maintenance
+313,23,Planned Maintenance,2026-03-12 10:00:00,2026-03-12 12:47:00,167,NONE,Scheduled preventive maintenance
+314,20,Planned Maintenance,2026-03-12 11:00:00,2026-03-12 14:40:00,220,NONE,Scheduled preventive maintenance
+315,22,Planned Maintenance,2026-03-12 13:00:00,2026-03-12 15:53:00,173,NONE,Scheduled preventive maintenance
+316,15,Planned Maintenance,2026-03-13 08:00:00,2026-03-13 09:49:00,109,NONE,Scheduled preventive maintenance
+317,24,Unplanned Failure,2026-03-13 09:01:00,2026-03-13 09:48:00,47,PRB-CARD,Replaced probe card
+318,5,Unplanned Failure,2026-03-13 10:12:00,2026-03-13 11:42:00,90,ETCH-LEAK,Replaced chamber seal and leak-checked
+319,16,Planned Maintenance,2026-03-13 11:00:00,2026-03-13 13:49:00,169,NONE,Scheduled preventive maintenance
+320,11,Planned Maintenance,2026-03-13 17:00:00,2026-03-13 20:36:00,216,NONE,Scheduled preventive maintenance
+321,25,Planned Maintenance,2026-03-13 18:00:00,2026-03-13 19:03:00,63,NONE,Scheduled preventive maintenance
+322,28,Unplanned Failure,2026-03-13 22:13:00,2026-03-13 22:43:00,30,MET-STAGE,Recalibrated metrology stage
+323,2,Planned Maintenance,2026-03-14 06:00:00,2026-03-14 08:25:00,145,NONE,Scheduled preventive maintenance
+324,8,Planned Maintenance,2026-03-14 15:00:00,2026-03-14 16:15:00,75,NONE,Scheduled preventive maintenance
+325,7,Planned Maintenance,2026-03-14 16:00:00,2026-03-14 18:14:00,134,NONE,Scheduled preventive maintenance
+326,14,Planned Maintenance,2026-03-14 18:00:00,2026-03-14 19:22:00,82,NONE,Scheduled preventive maintenance
+327,21,Unplanned Failure,2026-03-14 21:34:00,2026-03-14 22:42:00,68,CMP-PAD,Replaced polishing pad
+328,9,Planned Maintenance,2026-03-15 02:00:00,2026-03-15 04:24:00,144,NONE,Scheduled preventive maintenance
+329,1,Planned Maintenance,2026-03-15 11:00:00,2026-03-15 13:38:00,158,NONE,Scheduled preventive maintenance
+330,17,Planned Maintenance,2026-03-15 16:00:00,2026-03-15 19:57:00,237,NONE,Scheduled preventive maintenance
+331,7,Unplanned Failure,2026-03-15 21:10:00,2026-03-15 22:18:00,68,ETCH-LEAK,Replaced chamber seal and leak-checked
+332,3,Planned Maintenance,2026-03-16 01:00:00,2026-03-16 02:14:00,74,NONE,Scheduled preventive maintenance
+333,12,Planned Maintenance,2026-03-16 04:00:00,2026-03-16 07:21:00,201,NONE,Scheduled preventive maintenance
+334,21,Planned Maintenance,2026-03-16 05:00:00,2026-03-16 07:32:00,152,NONE,Scheduled preventive maintenance
+335,15,Unplanned Failure,2026-03-16 06:03:00,2026-03-16 07:54:00,111,IMP-SOURCE,Replaced ion source
+336,25,Unplanned Failure,2026-03-16 12:31:00,2026-03-16 12:53:00,22,PRB-STAGE,Recalibrated prober stage
+337,11,Unplanned Failure,2026-03-16 16:57:00,2026-03-16 19:09:00,132,CVD-HEATER,Replaced heater element
+338,20,Unplanned Failure,2026-03-16 20:21:00,2026-03-16 21:04:00,43,CMP-SLURRY,Flushed slurry line and replaced filter
+339,6,Planned Maintenance,2026-03-17 04:00:00,2026-03-17 05:51:00,111,NONE,Scheduled preventive maintenance
+340,13,Planned Maintenance,2026-03-17 04:00:00,2026-03-17 07:09:00,189,NONE,Scheduled preventive maintenance
+341,28,Unplanned Failure,2026-03-17 07:28:00,2026-03-17 08:42:00,74,MET-STAGE,Recalibrated metrology stage
+342,6,Unplanned Failure,2026-03-17 20:28:00,2026-03-17 21:12:00,44,ETCH-RF,Replaced RF generator
+343,30,Planned Maintenance,2026-03-18 00:00:00,2026-03-18 03:04:00,184,NONE,Scheduled preventive maintenance
+344,27,Planned Maintenance,2026-03-18 01:00:00,2026-03-18 04:37:00,217,NONE,Scheduled preventive maintenance
+345,11,Unplanned Failure,2026-03-18 01:57:00,2026-03-18 02:53:00,56,CVD-PUMP,Serviced vacuum pump
+346,27,Unplanned Failure,2026-03-18 04:16:00,2026-03-18 05:27:00,71,MET-STAGE,Recalibrated metrology stage
+347,24,Planned Maintenance,2026-03-18 05:00:00,2026-03-18 06:22:00,82,NONE,Scheduled preventive maintenance
+348,4,Planned Maintenance,2026-03-18 05:00:00,2026-03-18 08:09:00,189,NONE,Scheduled preventive maintenance
+349,26,Planned Maintenance,2026-03-18 09:00:00,2026-03-18 12:50:00,230,NONE,Scheduled preventive maintenance
+350,19,Planned Maintenance,2026-03-18 13:00:00,2026-03-18 14:06:00,66,NONE,Scheduled preventive maintenance
+351,4,Unplanned Failure,2026-03-18 19:29:00,2026-03-18 21:28:00,119,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+352,29,Unplanned Failure,2026-03-18 19:56:00,2026-03-18 21:35:00,99,MET-LENS,Cleaned and recalibrated lens
+353,29,Unplanned Failure,2026-03-19 06:39:00,2026-03-19 14:25:00,466,MET-LENS,Cleaned and recalibrated lens
+354,24,Unplanned Failure,2026-03-19 09:39:00,2026-03-19 10:10:00,31,PRB-CARD,Replaced probe card
+355,28,Unplanned Failure,2026-03-20 03:11:00,2026-03-20 05:39:00,148,MET-LENS,Cleaned and recalibrated lens
+356,5,Unplanned Failure,2026-03-20 04:50:00,2026-03-20 07:06:00,136,ETCH-LEAK,Replaced chamber seal and leak-checked
+357,21,Unplanned Failure,2026-03-20 04:55:00,2026-03-20 05:55:00,60,CMP-SLURRY,Flushed slurry line and replaced filter
+358,1,Unplanned Failure,2026-03-20 08:29:00,2026-03-20 09:04:00,35,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+359,29,Unplanned Failure,2026-03-20 08:44:00,2026-03-20 09:04:00,20,MET-LENS,Cleaned and recalibrated lens
+360,13,Unplanned Failure,2026-03-21 06:52:00,2026-03-21 07:25:00,33,CVD-PUMP,Serviced vacuum pump
+361,5,Unplanned Failure,2026-03-21 20:52:00,2026-03-21 22:29:00,97,ETCH-LEAK,Replaced chamber seal and leak-checked
+362,21,Unplanned Failure,2026-03-22 08:01:00,2026-03-22 08:31:00,30,CMP-PAD,Replaced polishing pad
+363,22,Unplanned Failure,2026-03-22 13:26:00,2026-03-22 13:47:00,21,PRB-STAGE,Recalibrated prober stage
+364,16,Unplanned Failure,2026-03-23 10:01:00,2026-03-23 10:39:00,38,IMP-BEAM,Retuned ion beam
+365,13,Unplanned Failure,2026-03-23 10:09:00,2026-03-23 10:24:00,15,CVD-HEATER,Replaced heater element
+366,16,Unplanned Failure,2026-03-23 16:39:00,2026-03-23 17:21:00,42,IMP-SOURCE,Replaced ion source
+367,2,Unplanned Failure,2026-03-25 11:52:00,2026-03-25 14:18:00,146,LITH-LASER,Replaced laser source
+368,13,Unplanned Failure,2026-03-25 12:54:00,2026-03-25 13:26:00,32,CVD-HEATER,Replaced heater element
+369,22,Unplanned Failure,2026-03-25 19:02:00,2026-03-25 21:57:00,175,PRB-CARD,Replaced probe card
+370,29,Unplanned Failure,2026-03-25 19:49:00,2026-03-25 20:59:00,70,MET-STAGE,Recalibrated metrology stage
+371,21,Unplanned Failure,2026-03-25 21:50:00,2026-03-25 22:29:00,39,CMP-SLURRY,Flushed slurry line and replaced filter
+372,1,Planned Maintenance,2026-03-26 01:00:00,2026-03-26 04:00:00,180,NONE,Scheduled preventive maintenance
+373,24,Unplanned Failure,2026-03-26 03:33:00,2026-03-26 06:07:00,154,PRB-STAGE,Recalibrated prober stage
+374,22,Planned Maintenance,2026-03-26 04:00:00,2026-03-26 07:58:00,238,NONE,Scheduled preventive maintenance
+375,10,Planned Maintenance,2026-03-26 04:00:00,2026-03-26 07:24:00,204,NONE,Scheduled preventive maintenance
+376,7,Planned Maintenance,2026-03-26 09:00:00,2026-03-26 12:47:00,227,NONE,Scheduled preventive maintenance
+377,14,Planned Maintenance,2026-03-26 09:00:00,2026-03-26 10:58:00,118,NONE,Scheduled preventive maintenance
+378,29,Planned Maintenance,2026-03-26 09:00:00,2026-03-26 12:30:00,210,NONE,Scheduled preventive maintenance
+379,16,Planned Maintenance,2026-03-26 12:00:00,2026-03-26 15:33:00,213,NONE,Scheduled preventive maintenance
+380,21,Planned Maintenance,2026-03-26 16:00:00,2026-03-26 18:18:00,138,NONE,Scheduled preventive maintenance
+381,3,Planned Maintenance,2026-03-26 19:00:00,2026-03-26 21:21:00,141,NONE,Scheduled preventive maintenance
+382,6,Unplanned Failure,2026-03-26 19:44:00,2026-03-26 22:24:00,160,ETCH-LEAK,Replaced chamber seal and leak-checked
+383,24,Unplanned Failure,2026-03-27 02:11:00,2026-03-27 02:59:00,48,PRB-CARD,Replaced probe card
+384,26,Planned Maintenance,2026-03-27 03:00:00,2026-03-27 06:17:00,197,NONE,Scheduled preventive maintenance
+385,7,Unplanned Failure,2026-03-27 06:01:00,2026-03-27 07:12:00,71,ETCH-LEAK,Replaced chamber seal and leak-checked
+386,5,Planned Maintenance,2026-03-27 15:00:00,2026-03-27 16:36:00,96,NONE,Scheduled preventive maintenance
+387,20,Planned Maintenance,2026-03-27 15:00:00,2026-03-27 16:16:00,76,NONE,Scheduled preventive maintenance
+388,30,Planned Maintenance,2026-03-27 16:00:00,2026-03-27 17:12:00,72,NONE,Scheduled preventive maintenance
+389,19,Unplanned Failure,2026-03-27 19:45:00,2026-03-27 20:39:00,54,CMP-HEAD,Replaced polishing head
+390,24,Unplanned Failure,2026-03-28 06:53:00,2026-03-28 07:57:00,64,PRB-STAGE,Recalibrated prober stage
+391,24,Planned Maintenance,2026-03-28 13:00:00,2026-03-28 15:59:00,179,NONE,Scheduled preventive maintenance
+392,18,Unplanned Failure,2026-03-28 13:59:00,2026-03-28 15:14:00,75,CMP-SLURRY,Flushed slurry line and replaced filter
+393,23,Planned Maintenance,2026-03-28 14:00:00,2026-03-28 17:07:00,187,NONE,Scheduled preventive maintenance
+394,19,Planned Maintenance,2026-03-28 14:00:00,2026-03-28 17:22:00,202,NONE,Scheduled preventive maintenance
+395,1,Unplanned Failure,2026-03-28 17:16:00,2026-03-28 17:58:00,42,LITH-LASER,Replaced laser source
+396,17,Planned Maintenance,2026-03-29 01:00:00,2026-03-29 03:16:00,136,NONE,Scheduled preventive maintenance
+397,4,Unplanned Failure,2026-03-29 01:14:00,2026-03-29 02:32:00,78,LITH-FOCUS,Recalibrated focus module
+398,4,Planned Maintenance,2026-03-29 03:00:00,2026-03-29 04:49:00,109,NONE,Scheduled preventive maintenance
+399,27,Unplanned Failure,2026-03-29 04:40:00,2026-03-29 06:53:00,133,MET-STAGE,Recalibrated metrology stage
+400,15,Planned Maintenance,2026-03-29 08:00:00,2026-03-29 10:39:00,159,NONE,Scheduled preventive maintenance
+401,9,Planned Maintenance,2026-03-29 17:00:00,2026-03-29 18:35:00,95,NONE,Scheduled preventive maintenance
+402,1,Unplanned Failure,2026-03-29 17:20:00,2026-03-29 18:14:00,54,LITH-FOCUS,Recalibrated focus module
+403,30,Unplanned Failure,2026-03-30 07:51:00,2026-03-30 08:55:00,64,MET-LENS,Cleaned and recalibrated lens
+404,24,Unplanned Failure,2026-03-30 12:11:00,2026-03-30 13:13:00,62,PRB-STAGE,Recalibrated prober stage
+405,8,Planned Maintenance,2026-03-30 14:00:00,2026-03-30 16:34:00,154,NONE,Scheduled preventive maintenance
+406,28,Planned Maintenance,2026-03-30 18:00:00,2026-03-30 21:35:00,215,NONE,Scheduled preventive maintenance
+407,13,Planned Maintenance,2026-03-30 18:00:00,2026-03-30 19:10:00,70,NONE,Scheduled preventive maintenance
+408,23,Unplanned Failure,2026-03-30 18:59:00,2026-03-30 19:43:00,44,PRB-STAGE,Recalibrated prober stage
+409,12,Planned Maintenance,2026-03-31 06:00:00,2026-03-31 07:55:00,115,NONE,Scheduled preventive maintenance
+410,18,Planned Maintenance,2026-03-31 10:00:00,2026-03-31 12:15:00,135,NONE,Scheduled preventive maintenance
+411,11,Planned Maintenance,2026-03-31 10:00:00,2026-03-31 12:11:00,131,NONE,Scheduled preventive maintenance
+412,27,Planned Maintenance,2026-03-31 11:00:00,2026-03-31 12:37:00,97,NONE,Scheduled preventive maintenance
+413,20,Unplanned Failure,2026-03-31 18:26:00,2026-03-31 20:54:00,148,CMP-HEAD,Replaced polishing head
+414,17,Unplanned Failure,2026-03-31 22:16:00,2026-04-01 00:32:00,136,IMP-BEAM,Retuned ion beam
+415,21,Unplanned Failure,2026-04-01 03:45:00,2026-04-01 05:18:00,93,CMP-HEAD,Replaced polishing head
+416,6,Planned Maintenance,2026-04-01 04:00:00,2026-04-01 06:54:00,174,NONE,Scheduled preventive maintenance
+417,14,Unplanned Failure,2026-04-01 04:15:00,2026-04-01 04:30:00,15,CVD-PUMP,Serviced vacuum pump
+418,2,Planned Maintenance,2026-04-01 11:00:00,2026-04-01 12:46:00,106,NONE,Scheduled preventive maintenance
+419,12,Unplanned Failure,2026-04-01 11:16:00,2026-04-01 14:55:00,219,CVD-HEATER,Replaced heater element
+420,25,Unplanned Failure,2026-04-01 13:31:00,2026-04-01 15:03:00,92,PRB-STAGE,Recalibrated prober stage
+421,25,Planned Maintenance,2026-04-01 17:00:00,2026-04-01 18:55:00,115,NONE,Scheduled preventive maintenance
+422,19,Unplanned Failure,2026-04-01 17:51:00,2026-04-01 22:55:00,304,CMP-HEAD,Replaced polishing head
+423,30,Unplanned Failure,2026-04-01 20:30:00,2026-04-01 21:53:00,83,MET-STAGE,Recalibrated metrology stage
+424,25,Unplanned Failure,2026-04-02 01:45:00,2026-04-02 02:22:00,37,PRB-CARD,Replaced probe card
+425,23,Unplanned Failure,2026-04-02 06:52:00,2026-04-02 10:01:00,189,PRB-STAGE,Recalibrated prober stage
+426,5,Unplanned Failure,2026-04-02 20:48:00,2026-04-02 21:33:00,45,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+427,13,Unplanned Failure,2026-04-03 17:08:00,2026-04-03 17:32:00,24,CVD-PUMP,Serviced vacuum pump
+428,21,Unplanned Failure,2026-04-04 15:20:00,2026-04-04 16:11:00,51,CMP-SLURRY,Flushed slurry line and replaced filter
+429,6,Unplanned Failure,2026-04-04 15:39:00,2026-04-04 16:39:00,60,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+430,29,Unplanned Failure,2026-04-05 02:46:00,2026-04-05 04:05:00,79,MET-LENS,Cleaned and recalibrated lens
+431,2,Unplanned Failure,2026-04-05 13:07:00,2026-04-05 14:23:00,76,LITH-FOCUS,Recalibrated focus module
+432,28,Unplanned Failure,2026-04-06 00:59:00,2026-04-06 06:43:00,344,MET-STAGE,Recalibrated metrology stage
+433,6,Unplanned Failure,2026-04-06 03:50:00,2026-04-06 05:37:00,107,ETCH-LEAK,Replaced chamber seal and leak-checked
+434,13,Unplanned Failure,2026-04-06 21:36:00,2026-04-06 22:10:00,34,CVD-PUMP,Serviced vacuum pump
+435,23,Unplanned Failure,2026-04-07 06:36:00,2026-04-07 07:10:00,34,PRB-CARD,Replaced probe card
+436,18,Unplanned Failure,2026-04-07 14:29:00,2026-04-07 14:54:00,25,CMP-HEAD,Replaced polishing head
+437,29,Unplanned Failure,2026-04-07 15:41:00,2026-04-07 17:13:00,92,MET-STAGE,Recalibrated metrology stage
+438,7,Planned Maintenance,2026-04-09 01:00:00,2026-04-09 02:47:00,107,NONE,Scheduled preventive maintenance
+439,11,Planned Maintenance,2026-04-09 04:00:00,2026-04-09 07:52:00,232,NONE,Scheduled preventive maintenance
+440,1,Planned Maintenance,2026-04-09 05:00:00,2026-04-09 08:43:00,223,NONE,Scheduled preventive maintenance
+441,18,Planned Maintenance,2026-04-09 05:00:00,2026-04-09 08:11:00,191,NONE,Scheduled preventive maintenance
+442,5,Planned Maintenance,2026-04-09 10:00:00,2026-04-09 11:07:00,67,NONE,Scheduled preventive maintenance
+443,6,Planned Maintenance,2026-04-09 15:00:00,2026-04-09 16:57:00,117,NONE,Scheduled preventive maintenance
+444,2,Unplanned Failure,2026-04-10 00:39:00,2026-04-10 01:20:00,41,LITH-LASER,Replaced laser source
+445,28,Planned Maintenance,2026-04-10 09:00:00,2026-04-10 10:57:00,117,NONE,Scheduled preventive maintenance
+446,30,Unplanned Failure,2026-04-10 11:38:00,2026-04-10 12:21:00,43,MET-LENS,Cleaned and recalibrated lens
+447,13,Planned Maintenance,2026-04-11 04:00:00,2026-04-11 05:25:00,85,NONE,Scheduled preventive maintenance
+448,20,Planned Maintenance,2026-04-11 11:00:00,2026-04-11 14:23:00,203,NONE,Scheduled preventive maintenance
+449,17,Planned Maintenance,2026-04-11 15:00:00,2026-04-11 17:05:00,125,NONE,Scheduled preventive maintenance
+450,24,Planned Maintenance,2026-04-11 16:00:00,2026-04-11 18:19:00,139,NONE,Scheduled preventive maintenance
+451,21,Planned Maintenance,2026-04-11 18:00:00,2026-04-11 19:02:00,62,NONE,Scheduled preventive maintenance
+452,11,Unplanned Failure,2026-04-11 19:00:00,2026-04-11 21:05:00,125,CVD-VALVE,Replaced valve and re-tested flow
+453,11,Unplanned Failure,2026-04-11 21:31:00,2026-04-11 22:16:00,45,CVD-VALVE,Replaced valve and re-tested flow
+454,26,Unplanned Failure,2026-04-12 01:40:00,2026-04-12 02:47:00,67,PRB-CARD,Replaced probe card
+455,14,Planned Maintenance,2026-04-12 02:00:00,2026-04-12 05:00:00,180,NONE,Scheduled preventive maintenance
+456,25,Planned Maintenance,2026-04-12 03:00:00,2026-04-12 06:18:00,198,NONE,Scheduled preventive maintenance
+457,3,Planned Maintenance,2026-04-12 06:00:00,2026-04-12 09:42:00,222,NONE,Scheduled preventive maintenance
+458,10,Planned Maintenance,2026-04-12 07:00:00,2026-04-12 08:20:00,80,NONE,Scheduled preventive maintenance
+459,12,Planned Maintenance,2026-04-12 07:00:00,2026-04-12 08:05:00,65,NONE,Scheduled preventive maintenance
+460,29,Planned Maintenance,2026-04-12 12:00:00,2026-04-12 14:17:00,137,NONE,Scheduled preventive maintenance
+461,9,Planned Maintenance,2026-04-12 15:00:00,2026-04-12 16:35:00,95,NONE,Scheduled preventive maintenance
+462,8,Planned Maintenance,2026-04-12 16:00:00,2026-04-12 19:36:00,216,NONE,Scheduled preventive maintenance
+463,4,Planned Maintenance,2026-04-13 06:00:00,2026-04-13 09:08:00,188,NONE,Scheduled preventive maintenance
+464,30,Planned Maintenance,2026-04-13 13:00:00,2026-04-13 15:29:00,149,NONE,Scheduled preventive maintenance
+465,28,Unplanned Failure,2026-04-14 04:41:00,2026-04-14 05:58:00,77,MET-LENS,Cleaned and recalibrated lens
+466,27,Planned Maintenance,2026-04-14 06:00:00,2026-04-14 09:58:00,238,NONE,Scheduled preventive maintenance
+467,11,Unplanned Failure,2026-04-14 06:31:00,2026-04-14 08:14:00,103,CVD-PUMP,Serviced vacuum pump
+468,2,Planned Maintenance,2026-04-14 16:00:00,2026-04-14 17:19:00,79,NONE,Scheduled preventive maintenance
+469,26,Unplanned Failure,2026-04-14 16:34:00,2026-04-14 17:17:00,43,PRB-STAGE,Recalibrated prober stage
+470,3,Unplanned Failure,2026-04-14 19:21:00,2026-04-14 20:31:00,70,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+471,29,Unplanned Failure,2026-04-14 19:57:00,2026-04-14 21:04:00,67,MET-STAGE,Recalibrated metrology stage
+472,16,Planned Maintenance,2026-04-15 01:00:00,2026-04-15 03:18:00,138,NONE,Scheduled preventive maintenance
+473,15,Planned Maintenance,2026-04-15 04:00:00,2026-04-15 07:09:00,189,NONE,Scheduled preventive maintenance
+474,6,Unplanned Failure,2026-04-15 05:02:00,2026-04-15 05:37:00,35,ETCH-RF,Replaced RF generator
+475,14,Unplanned Failure,2026-04-15 05:06:00,2026-04-15 06:58:00,112,CVD-HEATER,Replaced heater element
+476,22,Planned Maintenance,2026-04-15 07:00:00,2026-04-15 08:42:00,102,NONE,Scheduled preventive maintenance
+477,26,Planned Maintenance,2026-04-15 11:00:00,2026-04-15 14:18:00,198,NONE,Scheduled preventive maintenance
+478,23,Planned Maintenance,2026-04-15 12:00:00,2026-04-15 15:09:00,189,NONE,Scheduled preventive maintenance
+479,19,Planned Maintenance,2026-04-15 17:00:00,2026-04-15 18:01:00,61,NONE,Scheduled preventive maintenance
+480,1,Unplanned Failure,2026-04-16 01:13:00,2026-04-16 01:39:00,26,LITH-LASER,Replaced laser source
+481,15,Unplanned Failure,2026-04-16 04:30:00,2026-04-16 05:54:00,84,IMP-BEAM,Retuned ion beam
+482,13,Unplanned Failure,2026-04-16 08:21:00,2026-04-16 09:21:00,60,CVD-PUMP,Serviced vacuum pump
+483,15,Unplanned Failure,2026-04-16 16:46:00,2026-04-16 17:09:00,23,IMP-BEAM,Retuned ion beam
+484,30,Unplanned Failure,2026-04-16 18:52:00,2026-04-16 21:27:00,155,MET-LENS,Cleaned and recalibrated lens
+485,13,Unplanned Failure,2026-04-17 20:56:00,2026-04-17 21:48:00,52,CVD-PUMP,Serviced vacuum pump
+486,3,Unplanned Failure,2026-04-18 08:18:00,2026-04-18 08:56:00,38,LITH-FOCUS,Recalibrated focus module
+487,29,Unplanned Failure,2026-04-18 11:10:00,2026-04-18 12:08:00,58,MET-LENS,Cleaned and recalibrated lens
+488,16,Unplanned Failure,2026-04-18 22:36:00,2026-04-18 23:44:00,68,IMP-SOURCE,Replaced ion source
+489,4,Unplanned Failure,2026-04-19 05:41:00,2026-04-19 07:22:00,101,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+490,25,Unplanned Failure,2026-04-20 20:10:00,2026-04-20 21:47:00,97,PRB-CARD,Replaced probe card
+491,21,Unplanned Failure,2026-04-21 09:43:00,2026-04-21 10:56:00,73,CMP-HEAD,Replaced polishing head
+492,13,Unplanned Failure,2026-04-22 02:30:00,2026-04-22 05:20:00,170,CVD-PUMP,Serviced vacuum pump
+493,27,Unplanned Failure,2026-04-22 19:54:00,2026-04-22 20:15:00,21,MET-STAGE,Recalibrated metrology stage
+494,3,Planned Maintenance,2026-04-23 03:00:00,2026-04-23 04:45:00,105,NONE,Scheduled preventive maintenance
+495,13,Unplanned Failure,2026-04-23 11:12:00,2026-04-23 12:40:00,88,CVD-VALVE,Replaced valve and re-tested flow
+496,30,Planned Maintenance,2026-04-23 17:00:00,2026-04-23 18:31:00,91,NONE,Scheduled preventive maintenance
+497,18,Unplanned Failure,2026-04-23 23:38:00,2026-04-24 01:14:00,96,CMP-PAD,Replaced polishing pad
+498,22,Planned Maintenance,2026-04-24 05:00:00,2026-04-24 07:16:00,136,NONE,Scheduled preventive maintenance
+499,16,Planned Maintenance,2026-04-24 06:00:00,2026-04-24 09:22:00,202,NONE,Scheduled preventive maintenance
+500,29,Unplanned Failure,2026-04-24 09:26:00,2026-04-24 10:20:00,54,MET-STAGE,Recalibrated metrology stage
+501,19,Planned Maintenance,2026-04-24 10:00:00,2026-04-24 12:45:00,165,NONE,Scheduled preventive maintenance
+502,23,Unplanned Failure,2026-04-24 15:48:00,2026-04-24 16:40:00,52,PRB-STAGE,Recalibrated prober stage
+503,22,Unplanned Failure,2026-04-24 23:22:00,2026-04-25 00:45:00,83,PRB-STAGE,Recalibrated prober stage
+504,21,Unplanned Failure,2026-04-25 03:27:00,2026-04-25 05:54:00,147,CMP-PAD,Replaced polishing pad
+505,24,Unplanned Failure,2026-04-25 05:35:00,2026-04-25 07:28:00,113,PRB-STAGE,Recalibrated prober stage
+506,9,Planned Maintenance,2026-04-25 06:00:00,2026-04-25 07:50:00,110,NONE,Scheduled preventive maintenance
+507,23,Planned Maintenance,2026-04-25 06:00:00,2026-04-25 08:01:00,121,NONE,Scheduled preventive maintenance
+508,15,Unplanned Failure,2026-04-25 07:49:00,2026-04-25 08:53:00,64,IMP-SOURCE,Replaced ion source
+509,6,Planned Maintenance,2026-04-25 10:00:00,2026-04-25 12:39:00,159,NONE,Scheduled preventive maintenance
+510,26,Unplanned Failure,2026-04-25 11:24:00,2026-04-25 12:09:00,45,PRB-CARD,Replaced probe card
+511,18,Planned Maintenance,2026-04-25 13:00:00,2026-04-25 14:52:00,112,NONE,Scheduled preventive maintenance
+512,24,Unplanned Failure,2026-04-25 14:55:00,2026-04-25 16:04:00,69,PRB-CARD,Replaced probe card
+513,2,Planned Maintenance,2026-04-25 18:00:00,2026-04-25 21:14:00,194,NONE,Scheduled preventive maintenance
+514,12,Planned Maintenance,2026-04-25 18:00:00,2026-04-25 21:51:00,231,NONE,Scheduled preventive maintenance
+515,29,Unplanned Failure,2026-04-25 20:25:00,2026-04-25 21:43:00,78,MET-STAGE,Recalibrated metrology stage
+516,13,Unplanned Failure,2026-04-25 22:11:00,2026-04-26 01:37:00,206,CVD-HEATER,Replaced heater element
+517,8,Planned Maintenance,2026-04-26 02:00:00,2026-04-26 05:32:00,212,NONE,Scheduled preventive maintenance
+518,15,Planned Maintenance,2026-04-26 06:00:00,2026-04-26 08:51:00,171,NONE,Scheduled preventive maintenance
+519,20,Planned Maintenance,2026-04-26 08:00:00,2026-04-26 09:16:00,76,NONE,Scheduled preventive maintenance
+520,29,Planned Maintenance,2026-04-26 12:00:00,2026-04-26 14:37:00,157,NONE,Scheduled preventive maintenance
+521,4,Planned Maintenance,2026-04-26 15:00:00,2026-04-26 17:18:00,138,NONE,Scheduled preventive maintenance
+522,28,Planned Maintenance,2026-04-26 16:00:00,2026-04-26 18:56:00,176,NONE,Scheduled preventive maintenance
+523,5,Planned Maintenance,2026-04-27 01:00:00,2026-04-27 03:37:00,157,NONE,Scheduled preventive maintenance
+524,17,Planned Maintenance,2026-04-27 02:00:00,2026-04-27 03:59:00,119,NONE,Scheduled preventive maintenance
+525,13,Unplanned Failure,2026-04-27 02:52:00,2026-04-27 04:05:00,73,CVD-VALVE,Replaced valve and re-tested flow
+526,24,Planned Maintenance,2026-04-27 04:00:00,2026-04-27 06:18:00,138,NONE,Scheduled preventive maintenance
+527,1,Planned Maintenance,2026-04-27 05:00:00,2026-04-27 07:11:00,131,NONE,Scheduled preventive maintenance
+528,10,Planned Maintenance,2026-04-27 09:00:00,2026-04-27 10:17:00,77,NONE,Scheduled preventive maintenance
+529,25,Planned Maintenance,2026-04-27 16:00:00,2026-04-27 19:03:00,183,NONE,Scheduled preventive maintenance
+530,26,Unplanned Failure,2026-04-27 17:50:00,2026-04-27 20:10:00,140,PRB-CARD,Replaced probe card
+531,29,Unplanned Failure,2026-04-27 22:06:00,2026-04-27 23:23:00,77,MET-STAGE,Recalibrated metrology stage
+532,26,Planned Maintenance,2026-04-28 05:00:00,2026-04-28 06:13:00,73,NONE,Scheduled preventive maintenance
+533,11,Planned Maintenance,2026-04-28 06:00:00,2026-04-28 09:00:00,180,NONE,Scheduled preventive maintenance
+534,14,Planned Maintenance,2026-04-28 07:00:00,2026-04-28 09:35:00,155,NONE,Scheduled preventive maintenance
+535,23,Unplanned Failure,2026-04-28 10:26:00,2026-04-28 12:13:00,107,PRB-STAGE,Recalibrated prober stage
+536,27,Planned Maintenance,2026-04-28 16:00:00,2026-04-28 18:53:00,173,NONE,Scheduled preventive maintenance
+537,5,Unplanned Failure,2026-04-28 19:00:00,2026-04-28 20:33:00,93,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+538,7,Planned Maintenance,2026-04-29 01:00:00,2026-04-29 03:13:00,133,NONE,Scheduled preventive maintenance
+539,11,Unplanned Failure,2026-04-29 01:11:00,2026-04-29 01:50:00,39,CVD-VALVE,Replaced valve and re-tested flow
+540,21,Planned Maintenance,2026-04-29 04:00:00,2026-04-29 05:09:00,69,NONE,Scheduled preventive maintenance
+541,29,Unplanned Failure,2026-04-29 09:41:00,2026-04-29 10:26:00,45,MET-LENS,Cleaned and recalibrated lens
+542,13,Planned Maintenance,2026-04-29 16:00:00,2026-04-29 17:16:00,76,NONE,Scheduled preventive maintenance
+543,27,Unplanned Failure,2026-04-29 21:47:00,2026-04-29 22:11:00,24,MET-STAGE,Recalibrated metrology stage
+544,13,Unplanned Failure,2026-04-30 20:10:00,2026-04-30 21:15:00,65,CVD-HEATER,Replaced heater element
+545,10,Unplanned Failure,2026-05-01 00:48:00,2026-05-01 01:34:00,46,CVD-PUMP,Serviced vacuum pump
+546,8,Unplanned Failure,2026-05-01 07:18:00,2026-05-01 09:26:00,128,ETCH-RF,Replaced RF generator
+547,13,Unplanned Failure,2026-05-01 10:45:00,2026-05-01 11:35:00,50,CVD-HEATER,Replaced heater element
+548,2,Unplanned Failure,2026-05-01 12:08:00,2026-05-01 13:22:00,74,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+549,18,Unplanned Failure,2026-05-01 17:38:00,2026-05-01 19:07:00,89,CMP-PAD,Replaced polishing pad
+550,13,Unplanned Failure,2026-05-01 18:11:00,2026-05-01 18:44:00,33,CVD-VALVE,Replaced valve and re-tested flow
+551,19,Unplanned Failure,2026-05-02 04:09:00,2026-05-02 06:33:00,144,CMP-PAD,Replaced polishing pad
+552,22,Unplanned Failure,2026-05-02 08:31:00,2026-05-02 08:53:00,22,PRB-STAGE,Recalibrated prober stage
+553,22,Unplanned Failure,2026-05-02 14:37:00,2026-05-02 15:23:00,46,PRB-STAGE,Recalibrated prober stage
+554,21,Unplanned Failure,2026-05-02 14:55:00,2026-05-02 16:34:00,99,CMP-SLURRY,Flushed slurry line and replaced filter
+555,29,Unplanned Failure,2026-05-02 16:03:00,2026-05-02 17:03:00,60,MET-STAGE,Recalibrated metrology stage
+556,14,Unplanned Failure,2026-05-03 23:05:00,2026-05-04 04:27:00,322,CVD-PUMP,Serviced vacuum pump
+557,3,Unplanned Failure,2026-05-04 19:40:00,2026-05-04 20:36:00,56,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+558,18,Unplanned Failure,2026-05-04 21:38:00,2026-05-04 22:46:00,68,CMP-HEAD,Replaced polishing head
+559,21,Unplanned Failure,2026-05-05 01:21:00,2026-05-05 02:38:00,77,CMP-PAD,Replaced polishing pad
+560,22,Unplanned Failure,2026-05-05 05:06:00,2026-05-05 05:56:00,50,PRB-CARD,Replaced probe card
+561,13,Unplanned Failure,2026-05-05 11:20:00,2026-05-05 13:28:00,128,CVD-HEATER,Replaced heater element
+562,4,Unplanned Failure,2026-05-06 10:56:00,2026-05-06 13:22:00,146,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+563,14,Unplanned Failure,2026-05-06 15:10:00,2026-05-06 15:40:00,30,CVD-PUMP,Serviced vacuum pump
+564,17,Planned Maintenance,2026-05-07 00:00:00,2026-05-07 01:50:00,110,NONE,Scheduled preventive maintenance
+565,22,Planned Maintenance,2026-05-07 06:00:00,2026-05-07 08:43:00,163,NONE,Scheduled preventive maintenance
+566,8,Unplanned Failure,2026-05-07 06:30:00,2026-05-07 07:47:00,77,ETCH-LEAK,Replaced chamber seal and leak-checked
+567,15,Planned Maintenance,2026-05-07 18:00:00,2026-05-07 21:27:00,207,NONE,Scheduled preventive maintenance
+568,21,Unplanned Failure,2026-05-07 21:26:00,2026-05-07 22:57:00,91,CMP-PAD,Replaced polishing pad
+569,18,Unplanned Failure,2026-05-08 01:02:00,2026-05-08 04:26:00,204,CMP-SLURRY,Flushed slurry line and replaced filter
+570,19,Unplanned Failure,2026-05-08 08:59:00,2026-05-08 09:24:00,25,CMP-HEAD,Replaced polishing head
+571,11,Planned Maintenance,2026-05-08 09:00:00,2026-05-08 12:15:00,195,NONE,Scheduled preventive maintenance
+572,21,Planned Maintenance,2026-05-08 10:00:00,2026-05-08 11:16:00,76,NONE,Scheduled preventive maintenance
+573,16,Planned Maintenance,2026-05-08 12:00:00,2026-05-08 13:49:00,109,NONE,Scheduled preventive maintenance
+574,23,Unplanned Failure,2026-05-08 12:05:00,2026-05-08 12:36:00,31,PRB-CARD,Replaced probe card
+575,15,Unplanned Failure,2026-05-08 13:37:00,2026-05-08 16:46:00,189,IMP-SOURCE,Replaced ion source
+576,23,Planned Maintenance,2026-05-08 15:00:00,2026-05-08 17:44:00,164,NONE,Scheduled preventive maintenance
+577,3,Planned Maintenance,2026-05-09 00:00:00,2026-05-09 03:01:00,181,NONE,Scheduled preventive maintenance
+578,15,Unplanned Failure,2026-05-09 03:12:00,2026-05-09 04:25:00,73,IMP-SOURCE,Replaced ion source
+579,25,Planned Maintenance,2026-05-09 15:00:00,2026-05-09 17:28:00,148,NONE,Scheduled preventive maintenance
+580,4,Planned Maintenance,2026-05-09 16:00:00,2026-05-09 18:14:00,134,NONE,Scheduled preventive maintenance
+581,27,Unplanned Failure,2026-05-09 16:36:00,2026-05-09 18:57:00,141,MET-STAGE,Recalibrated metrology stage
+582,28,Planned Maintenance,2026-05-09 17:00:00,2026-05-09 18:45:00,105,NONE,Scheduled preventive maintenance
+583,13,Planned Maintenance,2026-05-09 19:00:00,2026-05-09 22:05:00,185,NONE,Scheduled preventive maintenance
+584,26,Planned Maintenance,2026-05-10 01:00:00,2026-05-10 03:08:00,128,NONE,Scheduled preventive maintenance
+585,17,Unplanned Failure,2026-05-10 01:04:00,2026-05-10 01:36:00,32,IMP-BEAM,Retuned ion beam
+586,7,Planned Maintenance,2026-05-10 02:00:00,2026-05-10 04:41:00,161,NONE,Scheduled preventive maintenance
+587,9,Planned Maintenance,2026-05-10 03:00:00,2026-05-10 04:59:00,119,NONE,Scheduled preventive maintenance
+588,6,Planned Maintenance,2026-05-10 04:00:00,2026-05-10 06:13:00,133,NONE,Scheduled preventive maintenance
+589,29,Planned Maintenance,2026-05-10 04:00:00,2026-05-10 07:26:00,206,NONE,Scheduled preventive maintenance
+590,27,Planned Maintenance,2026-05-10 05:00:00,2026-05-10 06:27:00,87,NONE,Scheduled preventive maintenance
+591,2,Unplanned Failure,2026-05-10 06:55:00,2026-05-10 07:50:00,55,LITH-FOCUS,Recalibrated focus module
+592,5,Planned Maintenance,2026-05-10 18:00:00,2026-05-10 19:55:00,115,NONE,Scheduled preventive maintenance
+593,24,Unplanned Failure,2026-05-10 18:51:00,2026-05-10 20:20:00,89,PRB-STAGE,Recalibrated prober stage
+594,18,Planned Maintenance,2026-05-10 19:00:00,2026-05-10 20:03:00,63,NONE,Scheduled preventive maintenance
+595,23,Unplanned Failure,2026-05-11 00:01:00,2026-05-11 00:50:00,49,PRB-CARD,Replaced probe card
+596,8,Planned Maintenance,2026-05-11 01:00:00,2026-05-11 04:09:00,189,NONE,Scheduled preventive maintenance
+597,1,Planned Maintenance,2026-05-11 03:00:00,2026-05-11 06:53:00,233,NONE,Scheduled preventive maintenance
+598,14,Planned Maintenance,2026-05-11 06:00:00,2026-05-11 07:26:00,86,NONE,Scheduled preventive maintenance
+599,30,Planned Maintenance,2026-05-11 12:00:00,2026-05-11 14:44:00,164,NONE,Scheduled preventive maintenance
+600,19,Planned Maintenance,2026-05-11 15:00:00,2026-05-11 17:59:00,179,NONE,Scheduled preventive maintenance
+601,25,Unplanned Failure,2026-05-11 17:07:00,2026-05-11 17:39:00,32,PRB-CARD,Replaced probe card
+602,11,Unplanned Failure,2026-05-11 17:18:00,2026-05-11 18:28:00,70,CVD-PUMP,Serviced vacuum pump
+603,15,Unplanned Failure,2026-05-12 07:36:00,2026-05-12 08:18:00,42,IMP-SOURCE,Replaced ion source
+604,20,Planned Maintenance,2026-05-12 08:00:00,2026-05-12 09:30:00,90,NONE,Scheduled preventive maintenance
+605,24,Planned Maintenance,2026-05-12 16:00:00,2026-05-12 19:08:00,188,NONE,Scheduled preventive maintenance
+606,23,Unplanned Failure,2026-05-13 11:40:00,2026-05-13 13:43:00,123,PRB-STAGE,Recalibrated prober stage
+607,10,Planned Maintenance,2026-05-13 16:00:00,2026-05-13 17:11:00,71,NONE,Scheduled preventive maintenance
+608,12,Planned Maintenance,2026-05-13 19:00:00,2026-05-13 22:04:00,184,NONE,Scheduled preventive maintenance
+609,2,Planned Maintenance,2026-05-13 19:00:00,2026-05-13 21:59:00,179,NONE,Scheduled preventive maintenance
+610,11,Unplanned Failure,2026-05-14 08:39:00,2026-05-14 10:07:00,88,CVD-VALVE,Replaced valve and re-tested flow
+611,9,Unplanned Failure,2026-05-14 10:38:00,2026-05-14 12:47:00,129,ETCH-LEAK,Replaced chamber seal and leak-checked
+612,3,Unplanned Failure,2026-05-15 01:14:00,2026-05-15 11:21:00,607,LITH-LASER,Replaced laser source
+613,5,Unplanned Failure,2026-05-15 01:52:00,2026-05-15 02:52:00,60,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+614,13,Unplanned Failure,2026-05-15 02:13:00,2026-05-15 04:09:00,116,CVD-VALVE,Replaced valve and re-tested flow
+615,13,Unplanned Failure,2026-05-15 04:28:00,2026-05-15 05:08:00,40,CVD-PUMP,Serviced vacuum pump
+616,3,Unplanned Failure,2026-05-15 17:01:00,2026-05-15 18:34:00,93,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+617,1,Unplanned Failure,2026-05-15 18:53:00,2026-05-15 20:47:00,114,LITH-FOCUS,Recalibrated focus module
+618,2,Unplanned Failure,2026-05-16 09:48:00,2026-05-16 11:16:00,88,LITH-LASER,Replaced laser source
+619,15,Unplanned Failure,2026-05-16 13:53:00,2026-05-16 15:16:00,83,IMP-SOURCE,Replaced ion source
+620,23,Unplanned Failure,2026-05-17 04:48:00,2026-05-17 08:08:00,200,PRB-CARD,Replaced probe card
+621,21,Unplanned Failure,2026-05-17 05:11:00,2026-05-17 07:39:00,148,CMP-PAD,Replaced polishing pad
+622,14,Unplanned Failure,2026-05-17 08:46:00,2026-05-17 09:01:00,15,CVD-PUMP,Serviced vacuum pump
+623,24,Unplanned Failure,2026-05-17 14:43:00,2026-05-17 17:20:00,157,PRB-STAGE,Recalibrated prober stage
+624,19,Unplanned Failure,2026-05-18 02:00:00,2026-05-18 03:27:00,87,CMP-PAD,Replaced polishing pad
+625,7,Unplanned Failure,2026-05-18 15:15:00,2026-05-18 20:01:00,286,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+626,28,Unplanned Failure,2026-05-18 17:59:00,2026-05-18 22:30:00,271,MET-STAGE,Recalibrated metrology stage
+627,21,Unplanned Failure,2026-05-18 18:06:00,2026-05-18 19:36:00,90,CMP-HEAD,Replaced polishing head
+628,10,Unplanned Failure,2026-05-19 20:16:00,2026-05-19 21:11:00,55,CVD-VALVE,Replaced valve and re-tested flow
+629,12,Unplanned Failure,2026-05-20 01:17:00,2026-05-20 02:00:00,43,CVD-VALVE,Replaced valve and re-tested flow
+630,25,Planned Maintenance,2026-05-21 02:00:00,2026-05-21 05:11:00,191,NONE,Scheduled preventive maintenance
+631,14,Planned Maintenance,2026-05-21 06:00:00,2026-05-21 07:52:00,112,NONE,Scheduled preventive maintenance
+632,1,Planned Maintenance,2026-05-21 07:00:00,2026-05-21 10:09:00,189,NONE,Scheduled preventive maintenance
+633,22,Unplanned Failure,2026-05-21 08:19:00,2026-05-21 09:58:00,99,PRB-CARD,Replaced probe card
+634,15,Planned Maintenance,2026-05-21 18:00:00,2026-05-21 19:28:00,88,NONE,Scheduled preventive maintenance
+635,4,Planned Maintenance,2026-05-22 03:00:00,2026-05-22 05:03:00,123,NONE,Scheduled preventive maintenance
+636,19,Unplanned Failure,2026-05-22 03:06:00,2026-05-22 04:03:00,57,CMP-SLURRY,Flushed slurry line and replaced filter
+637,10,Planned Maintenance,2026-05-22 08:00:00,2026-05-22 09:14:00,74,NONE,Scheduled preventive maintenance
+638,5,Planned Maintenance,2026-05-22 16:00:00,2026-05-22 19:03:00,183,NONE,Scheduled preventive maintenance
+639,13,Planned Maintenance,2026-05-22 19:00:00,2026-05-22 20:13:00,73,NONE,Scheduled preventive maintenance
+640,28,Unplanned Failure,2026-05-22 20:31:00,2026-05-22 21:30:00,59,MET-LENS,Cleaned and recalibrated lens
+641,3,Planned Maintenance,2026-05-23 01:00:00,2026-05-23 03:48:00,168,NONE,Scheduled preventive maintenance
+642,28,Planned Maintenance,2026-05-23 05:00:00,2026-05-23 07:55:00,175,NONE,Scheduled preventive maintenance
+643,4,Unplanned Failure,2026-05-23 12:47:00,2026-05-23 17:18:00,271,LITH-FOCUS,Recalibrated focus module
+644,8,Planned Maintenance,2026-05-23 16:00:00,2026-05-23 19:04:00,184,NONE,Scheduled preventive maintenance
+645,30,Planned Maintenance,2026-05-24 00:00:00,2026-05-24 01:15:00,75,NONE,Scheduled preventive maintenance
+646,27,Planned Maintenance,2026-05-24 09:00:00,2026-05-24 10:32:00,92,NONE,Scheduled preventive maintenance
+647,12,Unplanned Failure,2026-05-24 10:33:00,2026-05-24 13:10:00,157,CVD-PUMP,Serviced vacuum pump
+648,7,Planned Maintenance,2026-05-24 11:00:00,2026-05-24 12:33:00,93,NONE,Scheduled preventive maintenance
+649,9,Planned Maintenance,2026-05-24 12:00:00,2026-05-24 14:54:00,174,NONE,Scheduled preventive maintenance
+650,12,Planned Maintenance,2026-05-24 15:00:00,2026-05-24 16:43:00,103,NONE,Scheduled preventive maintenance
+651,12,Unplanned Failure,2026-05-24 16:12:00,2026-05-24 18:05:00,113,CVD-HEATER,Replaced heater element
+652,19,Planned Maintenance,2026-05-24 19:00:00,2026-05-24 20:21:00,81,NONE,Scheduled preventive maintenance
+653,17,Planned Maintenance,2026-05-25 03:00:00,2026-05-25 04:43:00,103,NONE,Scheduled preventive maintenance
+654,23,Planned Maintenance,2026-05-25 05:00:00,2026-05-25 07:12:00,132,NONE,Scheduled preventive maintenance
+655,20,Planned Maintenance,2026-05-25 07:00:00,2026-05-25 08:32:00,92,NONE,Scheduled preventive maintenance
+656,11,Planned Maintenance,2026-05-25 12:00:00,2026-05-25 13:18:00,78,NONE,Scheduled preventive maintenance
+657,29,Planned Maintenance,2026-05-26 03:00:00,2026-05-26 06:48:00,228,NONE,Scheduled preventive maintenance
+658,22,Unplanned Failure,2026-05-26 04:25:00,2026-05-26 07:10:00,165,PRB-CARD,Replaced probe card
+659,18,Planned Maintenance,2026-05-26 06:00:00,2026-05-26 07:21:00,81,NONE,Scheduled preventive maintenance
+660,29,Unplanned Failure,2026-05-26 06:55:00,2026-05-26 08:02:00,67,MET-LENS,Cleaned and recalibrated lens
+661,26,Planned Maintenance,2026-05-26 07:00:00,2026-05-26 09:49:00,169,NONE,Scheduled preventive maintenance
+662,23,Unplanned Failure,2026-05-26 10:09:00,2026-05-26 11:20:00,71,PRB-STAGE,Recalibrated prober stage
+663,6,Planned Maintenance,2026-05-26 16:00:00,2026-05-26 17:10:00,70,NONE,Scheduled preventive maintenance
+664,20,Unplanned Failure,2026-05-26 19:31:00,2026-05-26 22:31:00,180,CMP-PAD,Replaced polishing pad
+665,5,Unplanned Failure,2026-05-27 00:48:00,2026-05-27 01:56:00,68,ETCH-LEAK,Replaced chamber seal and leak-checked
+666,24,Planned Maintenance,2026-05-27 02:00:00,2026-05-27 03:15:00,75,NONE,Scheduled preventive maintenance
+667,19,Unplanned Failure,2026-05-27 02:23:00,2026-05-27 04:20:00,117,CMP-SLURRY,Flushed slurry line and replaced filter
+668,22,Planned Maintenance,2026-05-27 11:00:00,2026-05-27 12:40:00,100,NONE,Scheduled preventive maintenance
+669,16,Planned Maintenance,2026-05-27 13:00:00,2026-05-27 16:25:00,205,NONE,Scheduled preventive maintenance
+670,21,Planned Maintenance,2026-05-27 14:00:00,2026-05-27 15:20:00,80,NONE,Scheduled preventive maintenance
+671,2,Planned Maintenance,2026-05-27 18:00:00,2026-05-27 21:47:00,227,NONE,Scheduled preventive maintenance
+672,6,Unplanned Failure,2026-05-28 04:29:00,2026-05-28 07:20:00,171,ETCH-RF,Replaced RF generator
+673,29,Unplanned Failure,2026-05-28 18:38:00,2026-05-28 19:36:00,58,MET-LENS,Cleaned and recalibrated lens
+674,2,Unplanned Failure,2026-05-29 05:34:00,2026-05-29 06:01:00,27,LITH-FOCUS,Recalibrated focus module
+675,21,Unplanned Failure,2026-05-30 11:30:00,2026-05-30 11:56:00,26,CMP-SLURRY,Flushed slurry line and replaced filter
+676,6,Unplanned Failure,2026-05-30 16:55:00,2026-05-30 17:53:00,58,ETCH-LEAK,Replaced chamber seal and leak-checked
+677,23,Unplanned Failure,2026-05-31 14:30:00,2026-05-31 14:48:00,18,PRB-CARD,Replaced probe card
+678,11,Unplanned Failure,2026-06-01 09:34:00,2026-06-01 10:16:00,42,CVD-HEATER,Replaced heater element
+679,12,Unplanned Failure,2026-06-01 20:49:00,2026-06-01 21:49:00,60,CVD-PUMP,Serviced vacuum pump
+680,6,Unplanned Failure,2026-06-01 23:59:00,2026-06-02 01:37:00,98,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+681,25,Unplanned Failure,2026-06-02 00:19:00,2026-06-02 01:21:00,62,PRB-CARD,Replaced probe card
+682,1,Unplanned Failure,2026-06-02 11:32:00,2026-06-02 13:24:00,112,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+683,23,Planned Maintenance,2026-06-04 01:00:00,2026-06-04 03:16:00,136,NONE,Scheduled preventive maintenance
+684,12,Unplanned Failure,2026-06-04 07:35:00,2026-06-04 08:21:00,46,CVD-PUMP,Serviced vacuum pump
+685,5,Planned Maintenance,2026-06-04 08:00:00,2026-06-04 09:59:00,119,NONE,Scheduled preventive maintenance
+686,29,Unplanned Failure,2026-06-04 08:08:00,2026-06-04 10:23:00,135,MET-STAGE,Recalibrated metrology stage
+687,17,Planned Maintenance,2026-06-04 09:00:00,2026-06-04 11:14:00,134,NONE,Scheduled preventive maintenance
+688,29,Planned Maintenance,2026-06-04 10:00:00,2026-06-04 12:24:00,144,NONE,Scheduled preventive maintenance
+689,2,Unplanned Failure,2026-06-04 10:01:00,2026-06-04 14:22:00,261,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+690,13,Planned Maintenance,2026-06-04 11:00:00,2026-06-04 14:54:00,234,NONE,Scheduled preventive maintenance
+691,8,Planned Maintenance,2026-06-04 14:00:00,2026-06-04 15:21:00,81,NONE,Scheduled preventive maintenance
+692,6,Planned Maintenance,2026-06-04 15:00:00,2026-06-04 18:01:00,181,NONE,Scheduled preventive maintenance
+693,2,Unplanned Failure,2026-06-04 18:55:00,2026-06-04 19:26:00,31,LITH-LASER,Replaced laser source
+694,7,Planned Maintenance,2026-06-05 00:00:00,2026-06-05 02:03:00,123,NONE,Scheduled preventive maintenance
+695,9,Planned Maintenance,2026-06-05 10:00:00,2026-06-05 12:01:00,121,NONE,Scheduled preventive maintenance
+696,3,Unplanned Failure,2026-06-05 13:11:00,2026-06-05 14:51:00,100,LITH-FOCUS,Recalibrated focus module
+697,2,Planned Maintenance,2026-06-05 17:00:00,2026-06-05 18:50:00,110,NONE,Scheduled preventive maintenance
+698,30,Planned Maintenance,2026-06-06 00:00:00,2026-06-06 03:14:00,194,NONE,Scheduled preventive maintenance
+699,10,Planned Maintenance,2026-06-06 04:00:00,2026-06-06 06:45:00,165,NONE,Scheduled preventive maintenance
+700,12,Planned Maintenance,2026-06-06 12:00:00,2026-06-06 13:44:00,104,NONE,Scheduled preventive maintenance
+701,3,Planned Maintenance,2026-06-06 16:00:00,2026-06-06 18:18:00,138,NONE,Scheduled preventive maintenance
+702,27,Unplanned Failure,2026-06-06 16:06:00,2026-06-06 18:00:00,114,MET-STAGE,Recalibrated metrology stage
+703,17,Unplanned Failure,2026-06-06 16:33:00,2026-06-06 16:52:00,19,IMP-SOURCE,Replaced ion source
+704,24,Unplanned Failure,2026-06-06 16:51:00,2026-06-06 18:01:00,70,PRB-CARD,Replaced probe card
+705,11,Unplanned Failure,2026-06-06 19:54:00,2026-06-06 22:44:00,170,CVD-VALVE,Replaced valve and re-tested flow
+706,21,Unplanned Failure,2026-06-06 22:53:00,2026-06-07 00:39:00,106,CMP-SLURRY,Flushed slurry line and replaced filter
+707,11,Unplanned Failure,2026-06-07 05:46:00,2026-06-07 06:57:00,71,CVD-VALVE,Replaced valve and re-tested flow
+708,14,Planned Maintenance,2026-06-07 06:00:00,2026-06-07 08:29:00,149,NONE,Scheduled preventive maintenance
+709,27,Planned Maintenance,2026-06-07 13:00:00,2026-06-07 16:53:00,233,NONE,Scheduled preventive maintenance
+710,25,Planned Maintenance,2026-06-08 00:00:00,2026-06-08 03:58:00,238,NONE,Scheduled preventive maintenance
+711,13,Unplanned Failure,2026-06-08 00:30:00,2026-06-08 01:26:00,56,CVD-VALVE,Replaced valve and re-tested flow
+712,1,Planned Maintenance,2026-06-08 01:00:00,2026-06-08 04:50:00,230,NONE,Scheduled preventive maintenance
+713,11,Unplanned Failure,2026-06-08 03:17:00,2026-06-08 06:04:00,167,CVD-HEATER,Replaced heater element
+714,27,Unplanned Failure,2026-06-08 09:23:00,2026-06-08 13:20:00,237,MET-LENS,Cleaned and recalibrated lens
+715,21,Planned Maintenance,2026-06-08 10:00:00,2026-06-08 13:37:00,217,NONE,Scheduled preventive maintenance
+716,21,Unplanned Failure,2026-06-08 14:23:00,2026-06-08 15:11:00,48,CMP-HEAD,Replaced polishing head
+717,21,Unplanned Failure,2026-06-08 15:51:00,2026-06-08 16:56:00,65,CMP-PAD,Replaced polishing pad
+718,16,Planned Maintenance,2026-06-08 19:00:00,2026-06-08 21:02:00,122,NONE,Scheduled preventive maintenance
+719,29,Unplanned Failure,2026-06-08 21:02:00,2026-06-08 22:25:00,83,MET-STAGE,Recalibrated metrology stage
+720,18,Unplanned Failure,2026-06-09 00:46:00,2026-06-09 03:38:00,172,CMP-SLURRY,Flushed slurry line and replaced filter
+721,26,Planned Maintenance,2026-06-09 01:00:00,2026-06-09 04:11:00,191,NONE,Scheduled preventive maintenance
+722,15,Planned Maintenance,2026-06-09 08:00:00,2026-06-09 11:06:00,186,NONE,Scheduled preventive maintenance
+723,11,Unplanned Failure,2026-06-09 08:35:00,2026-06-09 09:02:00,27,CVD-VALVE,Replaced valve and re-tested flow
+724,19,Planned Maintenance,2026-06-09 09:00:00,2026-06-09 11:37:00,157,NONE,Scheduled preventive maintenance
+725,11,Planned Maintenance,2026-06-10 01:00:00,2026-06-10 03:26:00,146,NONE,Scheduled preventive maintenance
+726,15,Unplanned Failure,2026-06-10 01:32:00,2026-06-10 02:57:00,85,IMP-BEAM,Retuned ion beam
+727,6,Unplanned Failure,2026-06-10 05:53:00,2026-06-10 06:48:00,55,ETCH-RF,Replaced RF generator
+728,21,Unplanned Failure,2026-06-10 07:40:00,2026-06-10 08:26:00,46,CMP-PAD,Replaced polishing pad
+729,4,Planned Maintenance,2026-06-10 10:00:00,2026-06-10 11:54:00,114,NONE,Scheduled preventive maintenance
+730,18,Planned Maintenance,2026-06-10 11:00:00,2026-06-10 13:16:00,136,NONE,Scheduled preventive maintenance
+731,20,Planned Maintenance,2026-06-10 11:00:00,2026-06-10 12:36:00,96,NONE,Scheduled preventive maintenance
+732,22,Planned Maintenance,2026-06-10 13:00:00,2026-06-10 16:10:00,190,NONE,Scheduled preventive maintenance
+733,28,Planned Maintenance,2026-06-10 15:00:00,2026-06-10 17:48:00,168,NONE,Scheduled preventive maintenance
+734,24,Planned Maintenance,2026-06-10 18:00:00,2026-06-10 19:07:00,67,NONE,Scheduled preventive maintenance
+735,25,Unplanned Failure,2026-06-10 19:14:00,2026-06-10 22:24:00,190,PRB-STAGE,Recalibrated prober stage
+736,7,Unplanned Failure,2026-06-10 21:25:00,2026-06-10 21:40:00,15,ETCH-LEAK,Replaced chamber seal and leak-checked
+737,18,Unplanned Failure,2026-06-11 17:07:00,2026-06-11 18:05:00,58,CMP-HEAD,Replaced polishing head
+738,18,Unplanned Failure,2026-06-11 20:53:00,2026-06-11 21:22:00,29,CMP-SLURRY,Flushed slurry line and replaced filter
+739,28,Unplanned Failure,2026-06-11 22:55:00,2026-06-12 01:23:00,148,MET-LENS,Cleaned and recalibrated lens
+740,5,Unplanned Failure,2026-06-12 05:44:00,2026-06-12 06:28:00,44,ETCH-LEAK,Replaced chamber seal and leak-checked
+741,7,Unplanned Failure,2026-06-12 15:27:00,2026-06-12 16:59:00,92,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+742,1,Unplanned Failure,2026-06-13 04:01:00,2026-06-13 04:30:00,29,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+743,13,Unplanned Failure,2026-06-13 07:27:00,2026-06-13 09:03:00,96,CVD-PUMP,Serviced vacuum pump
+744,17,Unplanned Failure,2026-06-13 08:45:00,2026-06-13 10:00:00,75,IMP-SOURCE,Replaced ion source
+745,22,Unplanned Failure,2026-06-13 19:12:00,2026-06-13 19:27:00,15,PRB-CARD,Replaced probe card
+746,25,Unplanned Failure,2026-06-14 23:01:00,2026-06-14 23:48:00,47,PRB-STAGE,Recalibrated prober stage
+747,6,Unplanned Failure,2026-06-15 16:15:00,2026-06-15 19:42:00,207,ETCH-RF,Replaced RF generator
+748,16,Unplanned Failure,2026-06-16 15:52:00,2026-06-16 16:34:00,42,IMP-SOURCE,Replaced ion source
+749,21,Unplanned Failure,2026-06-16 18:32:00,2026-06-16 20:27:00,115,CMP-HEAD,Replaced polishing head
+750,22,Unplanned Failure,2026-06-17 01:37:00,2026-06-17 02:57:00,80,PRB-CARD,Replaced probe card
+751,10,Unplanned Failure,2026-06-17 03:08:00,2026-06-17 05:00:00,112,CVD-PUMP,Serviced vacuum pump
+752,10,Unplanned Failure,2026-06-17 11:29:00,2026-06-17 13:18:00,109,CVD-HEATER,Replaced heater element
+753,17,Unplanned Failure,2026-06-17 23:37:00,2026-06-17 23:59:00,22,IMP-BEAM,Retuned ion beam
+754,8,Unplanned Failure,2026-06-18 02:22:00,2026-06-18 03:22:00,60,ETCH-LEAK,Replaced chamber seal and leak-checked
+755,30,Planned Maintenance,2026-06-18 04:00:00,2026-06-18 05:05:00,65,NONE,Scheduled preventive maintenance
+756,5,Unplanned Failure,2026-06-18 06:06:00,2026-06-18 07:14:00,68,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+757,9,Unplanned Failure,2026-06-18 08:16:00,2026-06-18 09:07:00,51,ETCH-RF,Replaced RF generator
+758,3,Unplanned Failure,2026-06-18 08:51:00,2026-06-18 09:45:00,54,LITH-FOCUS,Recalibrated focus module
+759,20,Planned Maintenance,2026-06-18 09:00:00,2026-06-18 10:49:00,109,NONE,Scheduled preventive maintenance
+760,6,Unplanned Failure,2026-06-18 10:07:00,2026-06-18 10:43:00,36,ETCH-RF,Replaced RF generator
+761,21,Planned Maintenance,2026-06-18 13:00:00,2026-06-18 16:54:00,234,NONE,Scheduled preventive maintenance
+762,28,Planned Maintenance,2026-06-18 15:00:00,2026-06-18 18:18:00,198,NONE,Scheduled preventive maintenance
+763,7,Planned Maintenance,2026-06-18 18:00:00,2026-06-18 21:04:00,184,NONE,Scheduled preventive maintenance
+764,30,Unplanned Failure,2026-06-19 03:05:00,2026-06-19 03:46:00,41,MET-LENS,Cleaned and recalibrated lens
+765,11,Planned Maintenance,2026-06-19 06:00:00,2026-06-19 08:27:00,147,NONE,Scheduled preventive maintenance
+766,23,Planned Maintenance,2026-06-19 08:00:00,2026-06-19 09:16:00,76,NONE,Scheduled preventive maintenance
+767,29,Planned Maintenance,2026-06-19 19:00:00,2026-06-19 22:04:00,184,NONE,Scheduled preventive maintenance
+768,9,Planned Maintenance,2026-06-20 03:00:00,2026-06-20 06:08:00,188,NONE,Scheduled preventive maintenance
+769,3,Planned Maintenance,2026-06-20 04:00:00,2026-06-20 07:20:00,200,NONE,Scheduled preventive maintenance
+770,7,Unplanned Failure,2026-06-20 05:12:00,2026-06-20 06:54:00,102,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+771,14,Planned Maintenance,2026-06-20 06:00:00,2026-06-20 07:34:00,94,NONE,Scheduled preventive maintenance
+772,6,Planned Maintenance,2026-06-20 14:00:00,2026-06-20 17:11:00,191,NONE,Scheduled preventive maintenance
+773,1,Planned Maintenance,2026-06-20 19:00:00,2026-06-20 22:25:00,205,NONE,Scheduled preventive maintenance
+774,24,Unplanned Failure,2026-06-20 23:16:00,2026-06-21 00:06:00,50,PRB-CARD,Replaced probe card
+775,19,Planned Maintenance,2026-06-21 09:00:00,2026-06-21 12:10:00,190,NONE,Scheduled preventive maintenance
+776,19,Unplanned Failure,2026-06-21 09:35:00,2026-06-21 18:10:00,515,CMP-PAD,Replaced polishing pad
+777,12,Planned Maintenance,2026-06-21 15:00:00,2026-06-21 16:35:00,95,NONE,Scheduled preventive maintenance
+778,10,Planned Maintenance,2026-06-21 16:00:00,2026-06-21 19:20:00,200,NONE,Scheduled preventive maintenance
+779,4,Planned Maintenance,2026-06-21 18:00:00,2026-06-21 21:03:00,183,NONE,Scheduled preventive maintenance
+780,3,Unplanned Failure,2026-06-22 03:36:00,2026-06-22 06:53:00,197,LITH-ALIGN,Realigned stage and re-ran overlay calibration
+781,17,Planned Maintenance,2026-06-22 06:00:00,2026-06-22 07:09:00,69,NONE,Scheduled preventive maintenance
+782,26,Planned Maintenance,2026-06-22 07:00:00,2026-06-22 09:51:00,171,NONE,Scheduled preventive maintenance
+783,2,Planned Maintenance,2026-06-22 15:00:00,2026-06-22 17:43:00,163,NONE,Scheduled preventive maintenance
+784,13,Planned Maintenance,2026-06-22 19:00:00,2026-06-22 22:10:00,190,NONE,Scheduled preventive maintenance
+785,11,Unplanned Failure,2026-06-22 20:49:00,2026-06-22 21:55:00,66,CVD-HEATER,Replaced heater element
+786,15,Planned Maintenance,2026-06-23 00:00:00,2026-06-23 02:47:00,167,NONE,Scheduled preventive maintenance
+787,5,Planned Maintenance,2026-06-23 00:00:00,2026-06-23 02:07:00,127,NONE,Scheduled preventive maintenance
+788,27,Planned Maintenance,2026-06-23 03:00:00,2026-06-23 04:59:00,119,NONE,Scheduled preventive maintenance
+789,18,Planned Maintenance,2026-06-23 05:00:00,2026-06-23 06:50:00,110,NONE,Scheduled preventive maintenance
+790,30,Unplanned Failure,2026-06-23 05:01:00,2026-06-23 06:37:00,96,MET-LENS,Cleaned and recalibrated lens
+791,2,Unplanned Failure,2026-06-23 05:20:00,2026-06-23 06:06:00,46,LITH-FOCUS,Recalibrated focus module
+792,8,Unplanned Failure,2026-06-23 05:59:00,2026-06-23 07:00:00,61,ETCH-RF,Replaced RF generator
+793,8,Planned Maintenance,2026-06-23 12:00:00,2026-06-23 14:18:00,138,NONE,Scheduled preventive maintenance
+794,25,Planned Maintenance,2026-06-23 13:00:00,2026-06-23 16:10:00,190,NONE,Scheduled preventive maintenance
+795,19,Unplanned Failure,2026-06-24 06:41:00,2026-06-24 10:45:00,244,CMP-PAD,Replaced polishing pad
+796,22,Planned Maintenance,2026-06-24 07:00:00,2026-06-24 10:28:00,208,NONE,Scheduled preventive maintenance
+797,21,Unplanned Failure,2026-06-24 16:06:00,2026-06-24 16:54:00,48,CMP-HEAD,Replaced polishing head
+798,23,Unplanned Failure,2026-06-24 16:23:00,2026-06-24 19:08:00,165,PRB-CARD,Replaced probe card
+799,16,Planned Maintenance,2026-06-24 17:00:00,2026-06-24 19:22:00,142,NONE,Scheduled preventive maintenance
+800,24,Planned Maintenance,2026-06-24 18:00:00,2026-06-24 21:32:00,212,NONE,Scheduled preventive maintenance
+801,12,Unplanned Failure,2026-06-24 21:01:00,2026-06-24 22:18:00,77,CVD-VALVE,Replaced valve and re-tested flow
+802,23,Unplanned Failure,2026-06-25 02:50:00,2026-06-25 05:38:00,168,PRB-STAGE,Recalibrated prober stage
+803,11,Unplanned Failure,2026-06-25 03:00:00,2026-06-25 06:54:00,234,CVD-VALVE,Replaced valve and re-tested flow
+804,26,Unplanned Failure,2026-06-25 13:09:00,2026-06-25 14:20:00,71,PRB-CARD,Replaced probe card
+805,11,Unplanned Failure,2026-06-26 12:42:00,2026-06-26 13:42:00,60,CVD-HEATER,Replaced heater element
+806,21,Unplanned Failure,2026-06-26 15:01:00,2026-06-26 19:46:00,285,CMP-SLURRY,Flushed slurry line and replaced filter
+807,13,Unplanned Failure,2026-06-26 19:51:00,2026-06-26 20:25:00,34,CVD-HEATER,Replaced heater element
+808,24,Unplanned Failure,2026-06-27 12:35:00,2026-06-27 15:54:00,199,PRB-STAGE,Recalibrated prober stage
+809,29,Unplanned Failure,2026-06-27 16:06:00,2026-06-27 17:56:00,110,MET-STAGE,Recalibrated metrology stage
+810,11,Unplanned Failure,2026-06-27 19:53:00,2026-06-27 21:16:00,83,CVD-PUMP,Serviced vacuum pump
+811,10,Unplanned Failure,2026-06-27 23:08:00,2026-06-28 02:21:00,193,CVD-HEATER,Replaced heater element
+812,18,Unplanned Failure,2026-06-28 03:23:00,2026-06-28 04:07:00,44,CMP-SLURRY,Flushed slurry line and replaced filter
+813,16,Unplanned Failure,2026-06-28 12:15:00,2026-06-28 18:23:00,368,IMP-BEAM,Retuned ion beam
+814,11,Unplanned Failure,2026-06-28 18:59:00,2026-06-28 20:32:00,93,CVD-PUMP,Serviced vacuum pump
+815,14,Unplanned Failure,2026-06-29 00:06:00,2026-06-29 01:06:00,60,CVD-VALVE,Replaced valve and re-tested flow
+816,24,Unplanned Failure,2026-06-29 03:12:00,2026-06-29 04:32:00,80,PRB-CARD,Replaced probe card
+817,17,Unplanned Failure,2026-06-29 13:04:00,2026-06-29 14:05:00,61,IMP-SOURCE,Replaced ion source
+818,30,Unplanned Failure,2026-06-29 17:23:00,2026-06-29 18:18:00,55,MET-STAGE,Recalibrated metrology stage
+819,23,Unplanned Failure,2026-06-29 20:06:00,2026-06-29 21:02:00,56,PRB-CARD,Replaced probe card
+820,15,Unplanned Failure,2026-06-29 22:49:00,2026-06-29 23:43:00,54,IMP-SOURCE,Replaced ion source
+821,7,Unplanned Failure,2026-06-30 02:22:00,2026-06-30 04:29:00,127,ETCH-GAS,Cleaned gas lines and replaced mass-flow controller
+822,8,Unplanned Failure,2026-06-30 09:12:00,2026-06-30 10:37:00,85,ETCH-RF,Replaced RF generator

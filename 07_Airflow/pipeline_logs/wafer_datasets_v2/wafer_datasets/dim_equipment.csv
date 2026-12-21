@@ -1,0 +1,31 @@
+equipment_key,equipment,tool_type,process_stage,fab_area
+1,PS-01,Photolithography Stepper,Lithography,Fab-1 Bay A
+2,PS-02,Photolithography Stepper,Lithography,Fab-1 Bay B
+3,PS-03,Photolithography Stepper,Lithography,Fab-2 Bay A
+4,PS-04,Photolithography Stepper,Lithography,Fab-2 Bay B
+5,E-01,Etcher,Etch,Fab-1 Bay A
+6,E-02,Etcher,Etch,Fab-1 Bay B
+7,E-03,Etcher,Etch,Fab-2 Bay A
+8,E-04,Etcher,Etch,Fab-2 Bay B
+9,E-05,Etcher,Etch,Fab-1 Bay A
+10,CC-01,CVD Chamber,Deposition,Fab-1 Bay B
+11,CC-02,CVD Chamber,Deposition,Fab-2 Bay A
+12,CC-03,CVD Chamber,Deposition,Fab-2 Bay B
+13,CC-04,CVD Chamber,Deposition,Fab-1 Bay A
+14,CC-05,CVD Chamber,Deposition,Fab-1 Bay B
+15,II-01,Ion Implanter,Implant,Fab-2 Bay A
+16,II-02,Ion Implanter,Implant,Fab-2 Bay B
+17,II-03,Ion Implanter,Implant,Fab-1 Bay A
+18,CP-01,CMP Polisher,Planarization,Fab-1 Bay B
+19,CP-02,CMP Polisher,Planarization,Fab-2 Bay A
+20,CP-03,CMP Polisher,Planarization,Fab-2 Bay B
+21,CP-04,CMP Polisher,Planarization,Fab-1 Bay A
+22,WP-01,Wafer Prober,Test,Fab-1 Bay B
+23,WP-02,Wafer Prober,Test,Fab-2 Bay A
+24,WP-03,Wafer Prober,Test,Fab-2 Bay B
+25,WP-04,Wafer Prober,Test,Fab-1 Bay A
+26,WP-05,Wafer Prober,Test,Fab-1 Bay B
+27,MS-01,Metrology Scope,Inspection,Fab-2 Bay A
+28,MS-02,Metrology Scope,Inspection,Fab-2 Bay B
+29,MS-03,Metrology Scope,Inspection,Fab-1 Bay A
+30,MS-04,Metrology Scope,Inspection,Fab-1 Bay B

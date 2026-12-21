@@ -1,0 +1,35 @@
+# ---- secrets: never commit these ----
+.env
+*.pem
+*.key
+credentials
+.aws/
+**/profiles_local.yml
+
+# ---- generated files that can be rebuilt ----
+target/
+logs/
+dbt_packages/
+__pycache__/
+*.pyc
+processed/
+powerbi_data/
+pipeline_logs/*.log
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ---- environments and tools ----
+.venv/
+venv/
+af/
+tools/
+airflow/
+.vscode/
+.ipynb_checkpoints/
+
+# ---- OS and archives ----
+.DS_Store
+Thumbs.db
+*.zip
+~$*
