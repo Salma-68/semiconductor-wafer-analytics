@@ -2,8 +2,6 @@
 
 An end-to-end data engineering and analytics project for a semiconductor fab: raw production, defect, sensor, maintenance and order data go in; a governed, tested, automated pipeline and a Power BI dashboard come out.
 
-> Internship project (15 days) at Career Solutions by **Salma Beevi**. All data is **synthetic** (1 Jan to 30 Jun 2026), so no real manufacturing data is exposed.
-
 ![Architecture](02_Diagrams/1_architecture.png)
 
 ## What it does
