@@ -13,8 +13,17 @@ from flask import Flask, g, jsonify, request
 app = Flask(__name__)
 app.json.sort_keys = False
 API_KEY = os.environ.get("API_KEY", "")
-DB = dict(host=os.environ.get("DB_HOST", "localhost"), user=os.environ.get("DB_USER", "root"), password=os.environ.get("DB_PASSWORD", ""),
-          database=os.environ.get("DB_NAME", "wafer_mart"), port=int(os.environ.get("DB_PORT", "3306")), cursorclass=pymysql.cursors.DictCursor)
+DB = dict(
+    host=os.environ.get("DB_HOST", "localhost"),
+    user=os.environ.get("DB_USER", "root"),
+    password=os.environ.get("DB_PASSWORD", ""),
+    database=os.environ.get("DB_NAME", "wafer_mart"),
+    port=int(os.environ.get("DB_PORT", "3306")),
+    cursorclass=pymysql.cursors.DictCursor,
+    ssl_ca="/etc/ssl/certs/ca-certificates.crt",
+    ssl_verify_cert=True,
+    ssl_verify_identity=True
+)
 if not API_KEY:
     raise SystemExit("Set the API_KEY environment variable before starting the API.")
 
